@@ -1,0 +1,106 @@
+{
+  "date": "1939-11-29",
+  "edition_number": 90,
+  "source": {
+    "title": "Wikipedia: November 1939",
+    "url": "https://en.wikipedia.org/wiki/November_1939",
+    "permalink": "https://en.wikipedia.org/w/index.php?title=November_1939&oldid=1343205008",
+    "revid": 1343205008,
+    "license": "CC BY-SA 4.0",
+    "fetched": "2026-11-29T01:28:10+00:00"
+  },
+  "events": [
+    {
+      "kind": "event",
+      "text": "The German submarine U-35 surfaced and surrendered near the Shetland Islands after being disabled by depth charges from the British destroyers HMS Icarus, Kashmir and Kingston.",
+      "links": [
+        {
+          "title": "German submarine U-35 (1936)",
+          "url": "https://en.wikipedia.org/wiki/German_submarine_U-35_(1936)"
+        },
+        {
+          "title": "Shetland Islands",
+          "url": "https://en.wikipedia.org/wiki/Shetland_Islands"
+        },
+        {
+          "title": "HMS Icarus (D03)",
+          "url": "https://en.wikipedia.org/wiki/HMS_Icarus_(D03)"
+        },
+        {
+          "title": "HMS Kashmir (F12)",
+          "url": "https://en.wikipedia.org/wiki/HMS_Kashmir_(F12)"
+        },
+        {
+          "title": "HMS Kingston (F64)",
+          "url": "https://en.wikipedia.org/wiki/HMS_Kingston_(F64)"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "A decree of the Presidium of the Supreme Soviet granted all permanent residents of Soviet-occupied Poland full citizenship of the USSR. With this came the obligation to serve in the Red Army.",
+      "links": [
+        {
+          "title": "Presidium of the Supreme Soviet",
+          "url": "https://en.wikipedia.org/wiki/Presidium_of_the_Supreme_Soviet"
+        },
+        {
+          "title": "Occupation of Poland (1939–45)",
+          "url": "https://en.wikipedia.org/wiki/Occupation_of_Poland_(1939%E2%80%9345)"
+        },
+        {
+          "title": "Red Army",
+          "url": "https://en.wikipedia.org/wiki/Red_Army"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "Hitler issued Directive No. 9, Instructions for Warfare against the Economy of the Enemy. The directive focused on attacking British shipping and ports and blockading sea lanes using U-boats and naval mines.",
+      "links": [
+        {
+          "title": "List of Adolf Hitler's directives",
+          "url": "https://en.wikipedia.org/wiki/List_of_Adolf_Hitler%27s_directives"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "Fritz Julius Kuhn of the pro-Nazi German American Bund was found guilty on five counts of larceny and forgery in New York court.",
+      "links": [
+        {
+          "title": "Fritz Julius Kuhn",
+          "url": "https://en.wikipedia.org/wiki/Fritz_Julius_Kuhn"
+        },
+        {
+          "title": "German American Bund",
+          "url": "https://en.wikipedia.org/wiki/German_American_Bund"
+        }
+      ]
+    },
+    {
+      "kind": "born",
+      "text": "Born: Meco, record producer and musician, in Johnsonburg, Pennsylvania (d. 2023)",
+      "links": [
+        {
+          "title": "Meco",
+          "url": "https://en.wikipedia.org/wiki/Meco"
+        },
+        {
+          "title": "Johnsonburg, Pennsylvania",
+          "url": "https://en.wikipedia.org/wiki/Johnsonburg,_Pennsylvania"
+        }
+      ]
+    },
+    {
+      "kind": "died",
+      "text": "Died: Philipp Scheidemann, 74, German politician",
+      "links": [
+        {
+          "title": "Philipp Scheidemann",
+          "url": "https://en.wikipedia.org/wiki/Philipp_Scheidemann"
+        }
+      ]
+    }
+  ]
+}
