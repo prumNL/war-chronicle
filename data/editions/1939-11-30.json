@@ -1,0 +1,59 @@
+{
+  "date": "1939-11-30",
+  "number": 91,
+  "articles": [
+    {
+      "section": "Westfront en Oostfront",
+      "headline": "De winteroorlog begon toen de Sovjet-Unie Finland binnenviel. 600.000 soldaten…",
+      "location": "",
+      "body": [
+        "De winteroorlog begon toen de Sovjet-Unie Finland binnenviel. 600.000 soldaten van het Rode Leger begonnen de Finse grens over te steken en Sovjetvliegtuigen bombardeerden Helsinki."
+      ],
+      "context": "De winteroorlog was een oorlog tussen de Sovjet-Unie en Finland. Het begon met een Russische invasie van Finland op 30 november 1939, drie maanden na het uitbreken van de Tweede Wereldoorlog, en eindigde drie en een halve maand later met het Vredesverdrag van Moskou op 13 maart 1940.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "The Winter War began when the Soviet Union invaded Finland. 600,000 soldiers of the Red Army began to cross the Finnish border and Soviet aircraft bombed Helsinki.",
+      "sources": [
+        {
+          "title": "Wikipedia: November 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=November_1939&oldid=1343205008"
+        },
+        {
+          "title": "Wikipedia: Winter War (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Winter_War"
+        }
+      ]
+    },
+    {
+      "section": "Overleden",
+      "headline": "Overleden op deze dag",
+      "location": "",
+      "body": [
+        "Max Skladanowsky (76), Duitse uitvinder en filmmaker"
+      ],
+      "context": "",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "Died: Max Skladanowsky, 76, German inventor and filmmaker",
+      "sources": [
+        {
+          "title": "Wikipedia: November 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=November_1939&oldid=1343205008"
+        }
+      ]
+    }
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/A_Finnish_Maxim_M-32_machine_gun_nest_during_the_Winter_War.jpg/960px-A_Finnish_Maxim_M-32_machine_gun_nest_during_the_Winter_War.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:A_Finnish_Maxim_M-32_machine_gun_nest_during_the_Winter_War.jpg",
+    "about": "Winter War",
+    "credit": "Unknown author.",
+    "license": "Public domain",
+    "license_url": "",
+    "date": "Taken on 21 February 1940",
+    "caption": "Konekivääripesäke 100 m ryssistä n. 5 km Lemetistä pohjoiseen.",
+    "description_original": "Konekivääripesäke 100 m ryssistä n. 5 km Lemetistä pohjoiseen. Kuvan ampuja puolankalainen Antti Väisänen. Vasemmalla puolella todennäköisesti Onni Valkonen."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "date": "1939-11-30",
+  "edition_number": 91,
+  "source": {
+    "title": "Wikipedia: November 1939",
+    "url": "https://en.wikipedia.org/wiki/November_1939",
+    "permalink": "https://en.wikipedia.org/w/index.php?title=November_1939&oldid=1343205008",
+    "revid": 1343205008,
+    "license": "CC BY-SA 4.0",
+    "fetched": "2026-11-30T01:34:03+00:00"
+  },
+  "events": [
+    {
+      "kind": "event",
+      "text": "The Winter War began when the Soviet Union invaded Finland. 600,000 soldiers of the Red Army began to cross the Finnish border and Soviet aircraft bombed Helsinki.",
+      "links": [
+        {
+          "title": "Winter War",
+          "url": "https://en.wikipedia.org/wiki/Winter_War"
+        },
+        {
+          "title": "Red Army",
+          "url": "https://en.wikipedia.org/wiki/Red_Army"
+        },
+        {
+          "title": "Helsinki",
+          "url": "https://en.wikipedia.org/wiki/Helsinki"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "The Battle of Petsamo began.",
+      "links": [
+        {
+          "title": "Battle of Petsamo (1939)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Petsamo_(1939)"
+        }
+      ]
+    },
+    {
+      "kind": "died",
+      "text": "Died: Max Skladanowsky, 76, German inventor and filmmaker",
+      "links": [
+        {
+          "title": "Max Skladanowsky",
+          "url": "https://en.wikipedia.org/wiki/Max_Skladanowsky"
+        }
+      ]
+    }
+  ]
+}
