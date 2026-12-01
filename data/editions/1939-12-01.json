@@ -1,0 +1,40 @@
+{
+  "date": "1939-12-01",
+  "number": 92,
+  "articles": [
+    {
+      "section": "Westfront en Oostfront",
+      "headline": "De Sovjet-Unie heeft de Finse Democratische Republiek opgericht",
+      "location": "",
+      "body": [
+        "De Sovjet-Unie heeft de Finse Democratische Republiek opgericht, een marionettenstaat die actief is in door de Sovjet-Unie bezette delen van Finland."
+      ],
+      "context": "De Finse Democratische Republiek, ook bekend als de Terijoki-regering, was een kortstondige marionetstaat van de Sovjet-Unie in bezet Fins grondgebied van december 1939 tot maart 1940.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "The Soviet Union created the Finnish Democratic Republic, a puppet state operating in Soviet-occupied parts of Finland.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120"
+        },
+        {
+          "title": "Wikipedia: Finnish Democratic Republic (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Finnish_Democratic_Republic"
+        }
+      ]
+    }
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/1939_Finnish_Democratic_Republic.png/960px-1939_Finnish_Democratic_Republic.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:1939_Finnish_Democratic_Republic.png",
+    "about": "Finnish Democratic Republic",
+    "credit": "Михаил Семёнов",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2021-11-24",
+    "caption": "Kaart van de vermeende territoriale uitwisseling tussen de Finse Democratische Republiek en de USSR in het kader van het \"Verdrag van wederzijdse bijstand en vriendschap van 02.12.1939.\" De gebieden die naar verwachting naar de",
+    "description_original": "Map of the alleged territorial exchange between the Finnish Democratic Republic and the USSR under the \"Treaty of Mutual Assistance and Friendship of 02.12.1939.\" The territories that were planned to be transferred to the Finnish Democratic Republic from the USSR are indicated in green, and the territory of Finland, transferred to the Soviet Union, is in red."
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "date": "1939-12-01",
+  "edition_number": 92,
+  "source": {
+    "title": "Wikipedia: December 1939",
+    "url": "https://en.wikipedia.org/wiki/December_1939",
+    "permalink": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120",
+    "revid": 1380298120,
+    "license": "CC BY-SA 4.0",
+    "fetched": "2026-12-01T02:02:00+00:00"
+  },
+  "events": [
+    {
+      "kind": "event",
+      "text": "Risto Ryti replaced Aimo Cajander as Prime Minister of Finland.",
+      "links": [
+        {
+          "title": "Risto Ryti",
+          "url": "https://en.wikipedia.org/wiki/Risto_Ryti"
+        },
+        {
+          "title": "Aimo Cajander",
+          "url": "https://en.wikipedia.org/wiki/Aimo_Cajander"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "The Soviet Union created the Finnish Democratic Republic, a puppet state operating in Soviet-occupied parts of Finland.",
+      "links": [
+        {
+          "title": "Soviet Union",
+          "url": "https://en.wikipedia.org/wiki/Soviet_Union"
+        },
+        {
+          "title": "Finnish Democratic Republic",
+          "url": "https://en.wikipedia.org/wiki/Finnish_Democratic_Republic"
+        },
+        {
+          "title": "Puppet state",
+          "url": "https://en.wikipedia.org/wiki/Puppet_state"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "A recruitment office for volunteers to fight for the Finns opened in Stockholm, Sweden.",
+      "links": [
+        {
+          "title": "Stockholm",
+          "url": "https://en.wikipedia.org/wiki/Stockholm"
+        }
+      ]
+    }
+  ]
+}
