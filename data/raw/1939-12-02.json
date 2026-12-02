@@ -1,0 +1,74 @@
+{
+  "date": "1939-12-02",
+  "edition_number": 93,
+  "source": {
+    "title": "Wikipedia: December 1939",
+    "url": "https://en.wikipedia.org/wiki/December_1939",
+    "permalink": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120",
+    "revid": 1380298120,
+    "license": "CC BY-SA 4.0",
+    "fetched": "2026-12-02T02:28:27+00:00"
+  },
+  "events": [
+    {
+      "kind": "event",
+      "text": "The Roosevelt Administration imposed a \"moral embargo\" on the Soviet Union and urged American companies not to sell the Soviets airplanes or components in their manufacture.",
+      "links": [
+        {
+          "title": "Franklin D. Roosevelt",
+          "url": "https://en.wikipedia.org/wiki/Franklin_D._Roosevelt"
+        },
+        {
+          "title": "Embargo",
+          "url": "https://en.wikipedia.org/wiki/Embargo"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "The Red Army took Petsamo.",
+      "links": [
+        {
+          "title": "Pechengsky District",
+          "url": "https://en.wikipedia.org/wiki/Pechengsky_District"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "Navy defeated Army 10-0 in the Army–Navy Game in Philadelphia.",
+      "links": [
+        {
+          "title": "Navy Midshipmen football",
+          "url": "https://en.wikipedia.org/wiki/Navy_Midshipmen_football"
+        },
+        {
+          "title": "Army Black Knights football",
+          "url": "https://en.wikipedia.org/wiki/Army_Black_Knights_football"
+        },
+        {
+          "title": "Army–Navy Game",
+          "url": "https://en.wikipedia.org/wiki/Army%E2%80%93Navy_Game"
+        },
+        {
+          "title": "Philadelphia",
+          "url": "https://en.wikipedia.org/wiki/Philadelphia"
+        }
+      ]
+    },
+    {
+      "kind": "born",
+      "text": "Born: Harry Reid, politician, in Searchlight, Nevada (d. 2021)",
+      "links": [
+        {
+          "title": "Harry Reid",
+          "url": "https://en.wikipedia.org/wiki/Harry_Reid"
+        },
+        {
+          "title": "Searchlight, Nevada",
+          "url": "https://en.wikipedia.org/wiki/Searchlight,_Nevada"
+        }
+      ]
+    }
+  ]
+}

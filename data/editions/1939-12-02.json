@@ -1,0 +1,86 @@
+{
+  "date": "1939-12-02",
+  "number": 93,
+  "articles": [
+    {
+      "section": "Westfront en Oostfront",
+      "headline": "De regering-Roosevelt heeft de Sovjet-Unie een \"moreel embargo\" opgelegd en er…",
+      "location": "",
+      "body": [
+        "De regering-Roosevelt heeft de Sovjet-Unie een \"moreel embargo\" opgelegd en er bij Amerikaanse bedrijven op aangedrongen de Sovjet-vliegtuigen of onderdelen niet te verkopen."
+      ],
+      "context": "Franklin Delano Roosevelt, ook bekend als FDR, was de 32e president van de Verenigde Staten. Hij is de langste Amerikaanse president en de enige die meer dan twee termen heeft gediend.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "The Roosevelt Administration imposed a \"moral embargo\" on the Soviet Union and urged American companies not to sell the Soviets airplanes or components in their manufacture.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120"
+        },
+        {
+          "title": "Wikipedia: Franklin D. Roosevelt (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Franklin_D._Roosevelt"
+        }
+      ]
+    },
+    {
+      "section": "Internationale ontwikkelingen",
+      "headline": "De marine versloeg het leger met 10-0 in het leger",
+      "location": "",
+      "body": [
+        "De marine versloeg het leger met 10-0 in het leger."
+      ],
+      "context": "Het Navy Midshipmen voetbalteam vertegenwoordigt de United States Naval Academy in NCAA Division I FBS college voetbal. De Marine Academy voltooide haar laatste seizoen als een FBS onafhankelijke school in 2014, en werd een single-sport lid van de American Athletic Conference, nu bekend als de Amerikaanse Conferentie, vanaf 2015.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "Navy defeated Army 10-0 in the Army–Navy Game in Philadelphia.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120"
+        },
+        {
+          "title": "Wikipedia: Navy Midshipmen football (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Navy_Midshipmen_football"
+        }
+      ]
+    },
+    {
+      "section": "Westfront en Oostfront",
+      "headline": "Het Rode Leger nam Petsamo mee",
+      "location": "",
+      "body": [
+        "Het Rode Leger nam Petsamo mee."
+      ],
+      "context": "Pechengsky is een district in de Russische oblast Murmansk. Pechengsky is een gemeente in het Poolse woiwodschap Klein-Polen.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "The Red Army took Petsamo.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120"
+        },
+        {
+          "title": "Wikipedia: Pechengsky District (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Pechengsky_District"
+        }
+      ]
+    }
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/FDR_1944_Color_Portrait.jpg/960px-FDR_1944_Color_Portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:FDR_1944_Color_Portrait.jpg",
+    "about": "Franklin D. Roosevelt",
+    "credit": "Leon Perskie",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "date": "1944-08-22",
+    "caption": "Oorspronkelijke kleurtransparantie van FDR genomen op 1944 Officiële campagne Portretsessie door Leon A.",
+    "description_original": "Original color transparency of FDR taken at 1944 Official Campaign Portrait session by Leon A. Perskie, Hyde Park, New York, August 22, 1944. Gift of Beatrice Perskie Foxman and Dr. Stanley B. Foxman. August 22, 1944"
+  }
+}
