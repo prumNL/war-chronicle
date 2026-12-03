@@ -1,0 +1,59 @@
+{
+  "date": "1939-12-03",
+  "number": 94,
+  "articles": [
+    {
+      "section": "Duitsland en de Asmogendheden",
+      "headline": "24 Vickers Wellington bommenwerpers vielen Duitse oorlogsschepen aan bij Helaba",
+      "location": "",
+      "body": [
+        "24 Vickers Wellington bommenwerpers vielen Duitse oorlogsschepen aan bij Helaba. Een Duitse anti-vliegtuig batterij werd geraakt, waarschijnlijk de eerste Britse bom van de oorlog die landde op Duitse bodem."
+      ],
+      "context": "De Vickers Wellington is een bommenwerper ontworpen door Vickers-Armstrongs. Het was de enige Britse bommenlegger die werd geproduceerd voor de duur van de Tweede Wereldoorlog, en werd geproduceerd in een grotere hoeveelheid dan enige andere Brits-gebouwde bommenlegger.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "24 Vickers Wellington bombers raided German warships at Heligoland. A German anti-aircraft battery was hit, probably the first British bomb of the war to land on German soil.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120"
+        },
+        {
+          "title": "Wikipedia: Vickers Wellington (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Vickers_Wellington"
+        }
+      ]
+    },
+    {
+      "section": "Overleden",
+      "headline": "Overleden op deze dag",
+      "location": "",
+      "body": [
+        "Princess Louise, Duchess of Argyll (91), zesde kind van koningin Victoria en prins Albert"
+      ],
+      "context": "",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "Died: Princess Louise, Duchess of Argyll, 91, sixth child of Queen Victoria and Prince Albert",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120"
+        }
+      ]
+    }
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Vickers_Wellington.jpg/960px-Vickers_Wellington.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Vickers_Wellington.jpg",
+    "about": "Vickers Wellington",
+    "credit": "Photographer not identified, so UK Copyright contended to have lapsed 50 years after publication.",
+    "license": "Public domain",
+    "license_url": "",
+    "date": "",
+    "caption": "Vickers Wellington Mk.I medium bommenlegger",
+    "description_original": "Vickers Wellington Mk.I medium bomber"
+  }
+}

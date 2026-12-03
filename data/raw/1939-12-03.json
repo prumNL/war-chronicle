@@ -1,0 +1,48 @@
+{
+  "date": "1939-12-03",
+  "edition_number": 94,
+  "source": {
+    "title": "Wikipedia: December 1939",
+    "url": "https://en.wikipedia.org/wiki/December_1939",
+    "permalink": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120",
+    "revid": 1380298120,
+    "license": "CC BY-SA 4.0",
+    "fetched": "2026-12-03T02:38:55+00:00"
+  },
+  "events": [
+    {
+      "kind": "event",
+      "text": "Finland appealed to the League of Nations for intervention.",
+      "links": [
+        {
+          "title": "League of Nations",
+          "url": "https://en.wikipedia.org/wiki/League_of_Nations"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "24 Vickers Wellington bombers raided German warships at Heligoland. A German anti-aircraft battery was hit, probably the first British bomb of the war to land on German soil.",
+      "links": [
+        {
+          "title": "Vickers Wellington",
+          "url": "https://en.wikipedia.org/wiki/Vickers_Wellington"
+        },
+        {
+          "title": "Heligoland",
+          "url": "https://en.wikipedia.org/wiki/Heligoland"
+        }
+      ]
+    },
+    {
+      "kind": "died",
+      "text": "Died: Princess Louise, Duchess of Argyll, 91, sixth child of Queen Victoria and Prince Albert",
+      "links": [
+        {
+          "title": "Princess Louise, Duchess of Argyll",
+          "url": "https://en.wikipedia.org/wiki/Princess_Louise,_Duchess_of_Argyll"
+        }
+      ]
+    }
+  ]
+}
