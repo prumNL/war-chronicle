@@ -1,0 +1,32 @@
+{
+  "date": "1939-12-04",
+  "edition_number": 95,
+  "source": {
+    "title": "Wikipedia: December 1939",
+    "url": "https://en.wikipedia.org/wiki/December_1939",
+    "permalink": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120",
+    "revid": 1380298120,
+    "license": "CC BY-SA 4.0",
+    "fetched": "2026-12-04T02:32:47+00:00"
+  },
+  "events": [
+    {
+      "kind": "event",
+      "text": "The German submarine U-36 was sunk in the Heligoland Bight by the British submarine Salmon.",
+      "links": [
+        {
+          "title": "German submarine U-36 (1936)",
+          "url": "https://en.wikipedia.org/wiki/German_submarine_U-36_(1936)"
+        },
+        {
+          "title": "Heligoland Bight",
+          "url": "https://en.wikipedia.org/wiki/Heligoland_Bight"
+        },
+        {
+          "title": "HMS Salmon (N65)",
+          "url": "https://en.wikipedia.org/wiki/HMS_Salmon_(N65)"
+        }
+      ]
+    }
+  ]
+}
