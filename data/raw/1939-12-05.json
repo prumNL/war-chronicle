@@ -1,0 +1,60 @@
+{
+  "date": "1939-12-05",
+  "edition_number": 96,
+  "source": {
+    "title": "Wikipedia: December 1939",
+    "url": "https://en.wikipedia.org/wiki/December_1939",
+    "permalink": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120",
+    "revid": 1380298120,
+    "license": "CC BY-SA 4.0",
+    "fetched": "2026-12-05T01:41:14+00:00"
+  },
+  "events": [
+    {
+      "kind": "event",
+      "text": "The Soviet 7th Army reached the Mannerheim Line.",
+      "links": [
+        {
+          "title": "7th Army (Soviet Union)",
+          "url": "https://en.wikipedia.org/wiki/7th_Army_(Soviet_Union)"
+        },
+        {
+          "title": "Mannerheim Line",
+          "url": "https://en.wikipedia.org/wiki/Mannerheim_Line"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "Off the coast of Uruguay, the captain of the German passenger steamer Ussukuma decided to scuttle the ship when it was intercepted by the British cruiser Ajax. The Ajax rescued the 107 crew of the Ussukuma and interned them as enemy civilians.",
+      "links": [
+        {
+          "title": "Uruguay",
+          "url": "https://en.wikipedia.org/wiki/Uruguay"
+        },
+        {
+          "title": "SS Ussukuma",
+          "url": "https://en.wikipedia.org/wiki/SS_Ussukuma"
+        },
+        {
+          "title": "Scuttling",
+          "url": "https://en.wikipedia.org/wiki/Scuttling"
+        },
+        {
+          "title": "HMS Ajax (22)",
+          "url": "https://en.wikipedia.org/wiki/HMS_Ajax_(22)"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "Fritz Julius Kuhn was sentenced to 2½ to 5 years in prison for larceny and forgery.",
+      "links": [
+        {
+          "title": "Fritz Julius Kuhn",
+          "url": "https://en.wikipedia.org/wiki/Fritz_Julius_Kuhn"
+        }
+      ]
+    }
+  ]
+}

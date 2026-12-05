@@ -1,0 +1,63 @@
+{
+  "date": "1939-12-05",
+  "number": 96,
+  "articles": [
+    {
+      "section": "Duitsland en de Asmogendheden",
+      "headline": "Voor de kust van Uruguay besloot de kapitein van de Duitse passagiersstoomboot Ussukuma…",
+      "location": "",
+      "body": [
+        "Voor de kust van Uruguay besloot de kapitein van de Duitse passagiersstoomboot Ussukuma het schip te laten zinken toen het onderschept werd door de Britse kruiser Ajax. De Ajax hebben de 107 bemanning van de Ussukuma gered en geïnterneerd als vijandelijke burgers."
+      ],
+      "context": "Uruguay is een land in Zuid-Amerika. Het grenst aan Argentinië in het westen en zuidwesten en Brazilië in het noorden en noordoosten, terwijl het grenst aan de Río de la Plata in het zuiden en de Atlantische Oceaan in het zuidoosten.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "Off the coast of Uruguay, the captain of the German passenger steamer Ussukuma decided to scuttle the ship when it was intercepted by the British cruiser Ajax. The Ajax rescued the 107 crew of the Ussukuma and interned them as enemy civilians.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120"
+        },
+        {
+          "title": "Wikipedia: Uruguay (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Uruguay"
+        }
+      ]
+    },
+    {
+      "section": "Westfront en Oostfront",
+      "headline": "Het 7e Sovjetleger bereikte de Mannerheim Lijn",
+      "location": "",
+      "body": [
+        "Het 7e Sovjetleger bereikte de Mannerheim Lijn."
+      ],
+      "context": "Het 7e Leger was een Sovjet Rode Leger veldleger tijdens de Tweede Wereldoorlog, voornamelijk tegen Finland. Het werd ontbonden in 1944.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "The Soviet 7th Army reached the Mannerheim Line.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120"
+        },
+        {
+          "title": "Wikipedia: 7th Army (Soviet Union) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/7th_Army_(Soviet_Union)"
+        }
+      ]
+    }
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Ussukuma_1921_Deutsche_Ostafrikalinie.jpg/960px-Ussukuma_1921_Deutsche_Ostafrikalinie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Ussukuma_1921_Deutsche_Ostafrikalinie.jpg",
+    "about": "SS Ussukuma",
+    "credit": "Merker Berlin",
+    "license": "Public domain",
+    "license_url": "",
+    "date": "2009-03-11",
+    "caption": "Linien-Passagierschiff Ussukuma 1921",
+    "description_original": "Linien-Passagierschiff Ussukuma 1921"
+  }
+}
