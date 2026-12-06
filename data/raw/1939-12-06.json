@@ -1,0 +1,42 @@
+{
+  "date": "1939-12-06",
+  "edition_number": 97,
+  "source": {
+    "title": "Wikipedia: December 1939",
+    "url": "https://en.wikipedia.org/wiki/December_1939",
+    "permalink": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120",
+    "revid": 1380298120,
+    "license": "CC BY-SA 4.0",
+    "fetched": "2026-12-06T01:28:36+00:00"
+  },
+  "events": [
+    {
+      "kind": "event",
+      "text": "The Battle of Taipale began.",
+      "links": [
+        {
+          "title": "Battle of Taipale",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Taipale"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "The stage musical DuBarry Was a Lady with music by Cole Porter opened at the 46th Street Theatre on Broadway.",
+      "links": [
+        {
+          "title": "DuBarry Was a Lady",
+          "url": "https://en.wikipedia.org/wiki/DuBarry_Was_a_Lady"
+        },
+        {
+          "title": "Cole Porter",
+          "url": "https://en.wikipedia.org/wiki/Cole_Porter"
+        },
+        {
+          "title": "Richard Rodgers Theatre",
+          "url": "https://en.wikipedia.org/wiki/Richard_Rodgers_Theatre"
+        }
+      ]
+    }
+  ]
+}
