@@ -1,0 +1,54 @@
+{
+  "date": "1939-12-07",
+  "edition_number": 98,
+  "source": {
+    "title": "Wikipedia: December 1939",
+    "url": "https://en.wikipedia.org/wiki/December_1939",
+    "permalink": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120",
+    "revid": 1380298120,
+    "license": "CC BY-SA 4.0",
+    "fetched": "2026-12-07T01:31:18+00:00"
+  },
+  "events": [
+    {
+      "kind": "event",
+      "text": "The Battles of Kollaa and Suomussalmi began.",
+      "links": [
+        {
+          "title": "Battle of Kollaa",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Kollaa"
+        },
+        {
+          "title": "Battle of Suomussalmi",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Suomussalmi"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "SS Untersturmführer Herbert Lange began overseeing the euthanization of mentally disabled patients at the Dziekanka Psychiatric Hospital in Gniezno. Between this day and January 12, 1940, a total of 1,043 patients were loaded into a van and gassed with carbon monoxide.",
+      "links": [
+        {
+          "title": "Untersturmführer",
+          "url": "https://en.wikipedia.org/wiki/Untersturmf%C3%BChrer"
+        },
+        {
+          "title": "Herbert Lange",
+          "url": "https://en.wikipedia.org/wiki/Herbert_Lange"
+        },
+        {
+          "title": "Dziekanka",
+          "url": "https://en.wikipedia.org/wiki/Dziekanka"
+        },
+        {
+          "title": "Gniezno",
+          "url": "https://en.wikipedia.org/wiki/Gniezno"
+        },
+        {
+          "title": "Carbon monoxide",
+          "url": "https://en.wikipedia.org/wiki/Carbon_monoxide"
+        }
+      ]
+    }
+  ]
+}
