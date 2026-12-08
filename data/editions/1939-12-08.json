@@ -1,0 +1,45 @@
+{
+  "date": "1939-12-08",
+  "number": 99,
+  "articles": [
+    {
+      "section": "Politiek en diplomatie",
+      "headline": "De regering-Roosevelt stuurde Groot-Brittannië een diplomatieke nota van protest tegen…",
+      "location": "",
+      "body": [
+        "De regering-Roosevelt stuurde Groot-Brittannië een diplomatieke nota van protest tegen het Britse beleid om Duitse goederen op neutrale schepen in beslag te nemen."
+      ],
+      "context": "",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "The Roosevelt administration sent Britain a diplomatic note protesting the British policy of seizing German goods on neutral ships.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120"
+        }
+      ]
+    },
+    {
+      "section": "Overleden",
+      "headline": "Overleden op deze dag",
+      "location": "",
+      "body": [
+        "Ernest Schelling (63), Amerikaanse pianist en componist"
+      ],
+      "context": "",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "Died: Ernest Schelling, 63, American pianist and composer",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120"
+        }
+      ]
+    }
+  ],
+  "photo": null
+}

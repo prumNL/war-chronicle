@@ -1,0 +1,69 @@
+{
+  "date": "1939-12-08",
+  "edition_number": 99,
+  "source": {
+    "title": "Wikipedia: December 1939",
+    "url": "https://en.wikipedia.org/wiki/December_1939",
+    "permalink": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120",
+    "revid": 1380298120,
+    "license": "CC BY-SA 4.0",
+    "fetched": "2026-12-08T01:31:56+00:00"
+  },
+  "events": [
+    {
+      "kind": "event",
+      "text": "The Roosevelt administration sent Britain a diplomatic note protesting the British policy of seizing German goods on neutral ships.",
+      "links": []
+    },
+    {
+      "kind": "event",
+      "text": "Manuel Prado Ugarteche became President of Peru.",
+      "links": [
+        {
+          "title": "Manuel Prado Ugarteche",
+          "url": "https://en.wikipedia.org/wiki/Manuel_Prado_Ugarteche"
+        },
+        {
+          "title": "President of Peru",
+          "url": "https://en.wikipedia.org/wiki/President_of_Peru"
+        }
+      ]
+    },
+    {
+      "kind": "born",
+      "text": "Born: Red Berenson, ice hockey player and coach, in Regina, Saskatchewan; James Galway, flautist, in Belfast, Northern Ireland",
+      "links": [
+        {
+          "title": "Red Berenson",
+          "url": "https://en.wikipedia.org/wiki/Red_Berenson"
+        },
+        {
+          "title": "Regina, Saskatchewan",
+          "url": "https://en.wikipedia.org/wiki/Regina,_Saskatchewan"
+        },
+        {
+          "title": "James Galway",
+          "url": "https://en.wikipedia.org/wiki/James_Galway"
+        },
+        {
+          "title": "Belfast",
+          "url": "https://en.wikipedia.org/wiki/Belfast"
+        },
+        {
+          "title": "Northern Ireland",
+          "url": "https://en.wikipedia.org/wiki/Northern_Ireland"
+        }
+      ]
+    },
+    {
+      "kind": "died",
+      "text": "Died: Ernest Schelling, 63, American pianist and composer",
+      "links": [
+        {
+          "title": "Ernest Schelling",
+          "url": "https://en.wikipedia.org/wiki/Ernest_Schelling"
+        }
+      ]
+    }
+  ]
+}
