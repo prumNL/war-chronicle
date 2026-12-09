@@ -1,0 +1,90 @@
+{
+  "date": "1939-12-09",
+  "edition_number": 100,
+  "source": {
+    "title": "Wikipedia: December 1939",
+    "url": "https://en.wikipedia.org/wiki/December_1939",
+    "permalink": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120",
+    "revid": 1380298120,
+    "license": "CC BY-SA 4.0",
+    "fetched": "2026-12-09T01:35:17+00:00"
+  },
+  "events": [
+    {
+      "kind": "event",
+      "text": "The Winnipeg Blue Bombers edged the Ottawa Rough Riders 8-7 to win the 27th Grey Cup of Canadian football.",
+      "links": [
+        {
+          "title": "Winnipeg Blue Bombers",
+          "url": "https://en.wikipedia.org/wiki/Winnipeg_Blue_Bombers"
+        },
+        {
+          "title": "Ottawa Rough Riders",
+          "url": "https://en.wikipedia.org/wiki/Ottawa_Rough_Riders"
+        },
+        {
+          "title": "27th Grey Cup",
+          "url": "https://en.wikipedia.org/wiki/27th_Grey_Cup"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "The 1940 NFL draft was held. The Chicago Cardinals selected George Cafego of the University of Tennessee as the first overall pick.",
+      "links": [
+        {
+          "title": "1940 NFL draft",
+          "url": "https://en.wikipedia.org/wiki/1940_NFL_draft"
+        },
+        {
+          "title": "History of the Arizona Cardinals",
+          "url": "https://en.wikipedia.org/wiki/History_of_the_Arizona_Cardinals"
+        },
+        {
+          "title": "George Cafego",
+          "url": "https://en.wikipedia.org/wiki/George_Cafego"
+        },
+        {
+          "title": "University of Tennessee",
+          "url": "https://en.wikipedia.org/wiki/University_of_Tennessee"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "The German auxiliary cruiser Orion was commissioned.",
+      "links": [
+        {
+          "title": "German auxiliary cruiser Orion",
+          "url": "https://en.wikipedia.org/wiki/German_auxiliary_cruiser_Orion"
+        }
+      ]
+    },
+    {
+      "kind": "born",
+      "text": "Born: Virginia Vestoff, American actress, in New York City, New York (d. 1982 of cancer)",
+      "links": [
+        {
+          "title": "Virginia Vestoff",
+          "url": "https://en.wikipedia.org/wiki/Virginia_Vestoff"
+        },
+        {
+          "title": "New York City",
+          "url": "https://en.wikipedia.org/wiki/New_York_City"
+        },
+        {
+          "title": "New York (state)",
+          "url": "https://en.wikipedia.org/wiki/New_York_(state)"
+        },
+        {
+          "title": "1982",
+          "url": "https://en.wikipedia.org/wiki/1982"
+        },
+        {
+          "title": "Cancer",
+          "url": "https://en.wikipedia.org/wiki/Cancer"
+        }
+      ]
+    }
+  ]
+}

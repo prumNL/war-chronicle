@@ -1,0 +1,40 @@
+{
+  "date": "1939-12-09",
+  "number": 100,
+  "articles": [
+    {
+      "section": "Duitsland en de Asmogendheden",
+      "headline": "De Duitse hulpkruiser Orion kreeg opdracht",
+      "location": "",
+      "body": [
+        "De Duitse hulpkruiser Orion kreeg opdracht."
+      ],
+      "context": "Orion (HSK-1) was een hulpkruiser van de Duitse Kriegsmarine van Nazi-Duitsland die in de Tweede Wereldoorlog actief was als koopman. Blohm & Voss bouwde haar in 1930 in Hamburg als vrachtschip Kurmark.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "The German auxiliary cruiser Orion was commissioned.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120"
+        },
+        {
+          "title": "Wikipedia: German auxiliary cruiser Orion (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/German_auxiliary_cruiser_Orion"
+        }
+      ]
+    }
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Nordmark2_Hapag.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Nordmark2_Hapag.jpg",
+    "about": "German auxiliary cruiser Orion",
+    "credit": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": "",
+    "date": "1930",
+    "caption": "Der FrachterNORDMARK der Hapag",
+    "description_original": "Der FrachterNORDMARK der Hapag"
+  }
+}
