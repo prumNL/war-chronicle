@@ -1,0 +1,100 @@
+{
+  "date": "1939-12-10",
+  "edition_number": 101,
+  "source": {
+    "title": "Wikipedia: December 1939",
+    "url": "https://en.wikipedia.org/wiki/December_1939",
+    "permalink": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120",
+    "revid": 1380298120,
+    "license": "CC BY-SA 4.0",
+    "fetched": "2026-12-10T01:56:28+00:00"
+  },
+  "events": [
+    {
+      "kind": "event",
+      "text": "The 1939 Nobel Prizes were awarded in Stockholm. The recipients were Ernest Lawrence of the United States for Physics, Adolf Butenandt (Germany) and Leopold Ružička (Switzerland) for Chemistry, Gerhard Domagk (Germany) for Physiology or Medicine and Frans Eemil Sillanpää of Finland for Literature. The Peace Prize was not awarded. Nazi Germany forced Butenandt and Domagk to refuse their awards at the time, but they accepted them after the war. Lawrence did not travel to Europe because of the war but accepted his prize on February 29, 1940 at the University of California, Berkeley.",
+      "links": [
+        {
+          "title": "Nobel Prize",
+          "url": "https://en.wikipedia.org/wiki/Nobel_Prize"
+        },
+        {
+          "title": "Stockholm",
+          "url": "https://en.wikipedia.org/wiki/Stockholm"
+        },
+        {
+          "title": "Ernest Lawrence",
+          "url": "https://en.wikipedia.org/wiki/Ernest_Lawrence"
+        },
+        {
+          "title": "Nobel Prize in Physics",
+          "url": "https://en.wikipedia.org/wiki/Nobel_Prize_in_Physics"
+        },
+        {
+          "title": "Adolf Butenandt",
+          "url": "https://en.wikipedia.org/wiki/Adolf_Butenandt"
+        },
+        {
+          "title": "Leopold Ružička",
+          "url": "https://en.wikipedia.org/wiki/Leopold_Ru%C5%BEi%C4%8Dka"
+        },
+        {
+          "title": "Nobel Prize in Chemistry",
+          "url": "https://en.wikipedia.org/wiki/Nobel_Prize_in_Chemistry"
+        },
+        {
+          "title": "Gerhard Domagk",
+          "url": "https://en.wikipedia.org/wiki/Gerhard_Domagk"
+        },
+        {
+          "title": "Nobel Prize in Physiology or Medicine",
+          "url": "https://en.wikipedia.org/wiki/Nobel_Prize_in_Physiology_or_Medicine"
+        },
+        {
+          "title": "Frans Eemil Sillanpää",
+          "url": "https://en.wikipedia.org/wiki/Frans_Eemil_Sillanp%C3%A4%C3%A4"
+        },
+        {
+          "title": "Nobel Prize in Literature",
+          "url": "https://en.wikipedia.org/wiki/Nobel_Prize_in_Literature"
+        },
+        {
+          "title": "Nobel Peace Prize",
+          "url": "https://en.wikipedia.org/wiki/Nobel_Peace_Prize"
+        },
+        {
+          "title": "University of California, Berkeley",
+          "url": "https://en.wikipedia.org/wiki/University_of_California,_Berkeley"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "The first convoy of Canadian troops departed Halifax, Nova Scotia for England.",
+      "links": [
+        {
+          "title": "Halifax, Nova Scotia",
+          "url": "https://en.wikipedia.org/wiki/Halifax,_Nova_Scotia"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "The Green Bay Packers beat the New York Giants 27-0 in the NFL Championship Game.",
+      "links": [
+        {
+          "title": "Green Bay Packers",
+          "url": "https://en.wikipedia.org/wiki/Green_Bay_Packers"
+        },
+        {
+          "title": "New York Giants",
+          "url": "https://en.wikipedia.org/wiki/New_York_Giants"
+        },
+        {
+          "title": "1939 NFL Championship Game",
+          "url": "https://en.wikipedia.org/wiki/1939_NFL_Championship_Game"
+        }
+      ]
+    }
+  ]
+}

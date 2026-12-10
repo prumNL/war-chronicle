@@ -1,0 +1,63 @@
+{
+  "date": "1939-12-10",
+  "number": 101,
+  "articles": [
+    {
+      "section": "Westfront en Oostfront",
+      "headline": "De Nobelprijzen van 1939 werden uitgereikt in Stockholm",
+      "location": "",
+      "body": [
+        "De Nobelprijzen van 1939 werden uitgereikt in Stockholm. De ontvangers waren Ernest Lawrence van de Verenigde Staten voor Natuurkunde, Adolf Butenandt (Duitsland) en Leopold Ružička (Zwitserland) voor Chemie, Gerhard Domagk (Duitsland) voor Fysiologie of Geneeskunde en Frans Eemil Sillanpää van Finland voor Literatuur. De Vredesprijs werd niet toegekend. Nazi-Duitsland dwong Butenandt en Domagk om hun prijzen te weigeren, maar ze accepteerden ze na de oorlog. Lawrence reisde niet naar Europa vanwege de oorlog, maar accepteerde zijn prijs op 29 februari 1940 aan de Universiteit van Californië, Berkeley."
+      ],
+      "context": "De Nobelprijzen worden uitgereikt door de Nobelstichting en toegekend volgens het beginsel van \"ten behoeve van de mensheid.\" De prijzen werden voor het eerst uitgereikt in 1901, ter gelegenheid van de vijfde verjaardag van de dood van Alfred Nobel.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "The 1939 Nobel Prizes were awarded in Stockholm. The recipients were Ernest Lawrence of the United States for Physics, Adolf Butenandt (Germany) and Leopold Ružička (Switzerland) for Chemistry, Gerhard Domagk (Germany) for Physiology or Medicine and Frans Eemil Sillanpää of Finland for Literature. The Peace Prize was not awarded. Nazi Germany forced Butenandt and Domagk to refuse their awards at the time, but they accepted them after the war. Lawrence did not travel to Europe because of the war but accepted his prize on February 29, 1940 at the University of California, Berkeley.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120"
+        },
+        {
+          "title": "Wikipedia: Nobel Prize (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Nobel_Prize"
+        }
+      ]
+    },
+    {
+      "section": "Internationale ontwikkelingen",
+      "headline": "Het eerste konvooi van Canadese troepen verliet Halifax, Nova Scotia naar Engeland",
+      "location": "",
+      "body": [
+        "Het eerste konvooi van Canadese troepen verliet Halifax, Nova Scotia naar Engeland."
+      ],
+      "context": "Halifax is een plaats en gemeente in de Canadese provincie Nova Scotia. Het bestaat uit vier voormalige gemeenten die in 1996 werden samengevoegd: Halifax, Dartmouth, Bedford en Halifax County.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "The first convoy of Canadian troops departed Halifax, Nova Scotia for England.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120"
+        },
+        {
+          "title": "Wikipedia: Halifax, Nova Scotia (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Halifax,_Nova_Scotia"
+        }
+      ]
+    }
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Marie_Sk%C5%82odowska-Curie%27s_Nobel_Prize_in_Chemistry_1911.jpg/960px-Marie_Sk%C5%82odowska-Curie%27s_Nobel_Prize_in_Chemistry_1911.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Marie_Sk%C5%82odowska-Curie%27s_Nobel_Prize_in_Chemistry_1911.jpg",
+    "about": "Nobel Prize",
+    "credit": "Nobel Foundation, diploma by Sofia Gisberg[1]",
+    "license": "Public domain",
+    "license_url": "",
+    "date": "1911",
+    "caption": "Marie Skłodowska-Curie Nobelprijs Diploma",
+    "description_original": "Marie Skłodowska-Curie Nobel Prize Diploma"
+  }
+}
