@@ -1,0 +1,40 @@
+{
+  "date": "1939-12-11",
+  "number": 102,
+  "articles": [
+    {
+      "section": "Westfront en Oostfront",
+      "headline": "De Liga van Naties stuurde de Sovjet-Unie een telegram waarin werd opgeroepen…",
+      "location": "",
+      "body": [
+        "De Liga van Naties stuurde de Sovjet-Unie een telegram waarin werd opgeroepen de vijandelijkheden met Finland te staken en het geschil met Finland te onderwerpen aan bemiddeling door de Liga."
+      ],
+      "context": "De Liga van Naties was de eerste internationale intergouvernementele organisatie waarvan de voornaamste missie was de wereldvrede te handhaven. Het werd opgericht op 10 januari 1920 door de Vredesconferentie van Parijs die de Eerste Wereldoorlog beëindigde.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "The League of Nations sent the Soviet Union a telegram calling for a cessation of hostilities with Finland and to submit the dispute with Finland to mediation by the League.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120"
+        },
+        {
+          "title": "Wikipedia: League of Nations (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/League_of_Nations"
+        }
+      ]
+    }
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/LN_member_states_animation.gif/960px-LN_member_states_animation.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:LN_member_states_animation.gif",
+    "about": "League of Nations",
+    "credit": "Maps & Lucy",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "date": "2009-11-24",
+    "caption": "Een bewegingskaart die de leden van de Volkerenbond in de geschiedenis weergeeft.  - Ik heb het. Wat is er? Wat?",
+    "description_original": "A motion map depicting the members of the League of Nations throughout its history. العربية: خريطة العالم (1920-1945) تظهر الدول في عصبة الأمم عبر تاريخها. الأسود: دول أعضاء. الرمادي: دول خارج المنظمة. الأحمر: دول الانتداب Members Colonies of members Mandates Non-members Colonies of non-members"
+  }
+}

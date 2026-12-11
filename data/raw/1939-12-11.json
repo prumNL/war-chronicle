@@ -1,0 +1,38 @@
+{
+  "date": "1939-12-11",
+  "edition_number": 102,
+  "source": {
+    "title": "Wikipedia: December 1939",
+    "url": "https://en.wikipedia.org/wiki/December_1939",
+    "permalink": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120",
+    "revid": 1380298120,
+    "license": "CC BY-SA 4.0",
+    "fetched": "2026-12-11T01:57:07+00:00"
+  },
+  "events": [
+    {
+      "kind": "event",
+      "text": "The League of Nations sent the Soviet Union a telegram calling for a cessation of hostilities with Finland and to submit the dispute with Finland to mediation by the League.",
+      "links": [
+        {
+          "title": "League of Nations",
+          "url": "https://en.wikipedia.org/wiki/League_of_Nations"
+        }
+      ]
+    },
+    {
+      "kind": "born",
+      "text": "Born: Thomas McGuane, author, in Wyandotte, Michigan",
+      "links": [
+        {
+          "title": "Thomas McGuane",
+          "url": "https://en.wikipedia.org/wiki/Thomas_McGuane"
+        },
+        {
+          "title": "Wyandotte, Michigan",
+          "url": "https://en.wikipedia.org/wiki/Wyandotte,_Michigan"
+        }
+      ]
+    }
+  ]
+}
