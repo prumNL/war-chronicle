@@ -1,0 +1,62 @@
+{
+  "date": "1939-12-12",
+  "edition_number": 103,
+  "source": {
+    "title": "Wikipedia: December 1939",
+    "url": "https://en.wikipedia.org/wiki/December_1939",
+    "permalink": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120",
+    "revid": 1380298120,
+    "license": "CC BY-SA 4.0",
+    "fetched": "2026-12-12T01:53:52+00:00"
+  },
+  "events": [
+    {
+      "kind": "event",
+      "text": "The British destroyer HMS Duchess sank in a collision with the battleship Barham off the Mull of Kintyre.",
+      "links": [
+        {
+          "title": "HMS Duchess (H64)",
+          "url": "https://en.wikipedia.org/wiki/HMS_Duchess_(H64)"
+        },
+        {
+          "title": "HMS Barham (04)",
+          "url": "https://en.wikipedia.org/wiki/HMS_Barham_(04)"
+        },
+        {
+          "title": "Mull of Kintyre",
+          "url": "https://en.wikipedia.org/wiki/Mull_of_Kintyre"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "The Battle of Tolvajärvi was fought, resulting in Finnish victory.",
+      "links": [
+        {
+          "title": "Battle of Tolvajärvi",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Tolvaj%C3%A4rvi"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "German submarine U-50 was commissioned.",
+      "links": [
+        {
+          "title": "German submarine U-50 (1939)",
+          "url": "https://en.wikipedia.org/wiki/German_submarine_U-50_(1939)"
+        }
+      ]
+    },
+    {
+      "kind": "died",
+      "text": "Died: Douglas Fairbanks, 56, American actor and filmmaker (heart attack)",
+      "links": [
+        {
+          "title": "Douglas Fairbanks",
+          "url": "https://en.wikipedia.org/wiki/Douglas_Fairbanks"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "date": "1939-12-12",
+  "number": 103,
+  "articles": [
+    {
+      "section": "Geallieerden",
+      "headline": "De Britse torpedobootjager HMS hertogin zonk in een botsing met het slagschip Barham…",
+      "location": "",
+      "body": [
+        "De Britse torpedobootjager HMS hertogin zonk in een botsing met het slagschip Barham van de Mull of Kintyre."
+      ],
+      "context": "HMS Duchess was een D-klasse destroyer gebouwd voor de Royal Navy in de vroege jaren 1930. Het schip werd aanvankelijk toegewezen aan de Mediterrane vloot voordat ze werd overgebracht naar China Station in begin 1935.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "The British destroyer HMS Duchess sank in a collision with the battleship Barham off the Mull of Kintyre.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120"
+        },
+        {
+          "title": "Wikipedia: HMS Duchess (H64) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/HMS_Duchess_(H64)"
+        }
+      ]
+    },
+    {
+      "section": "Duitsland en de Asmogendheden",
+      "headline": "De Duitse onderzeeër U-50 kreeg opdracht",
+      "location": "",
+      "body": [
+        "De Duitse onderzeeër U-50 kreeg opdracht."
+      ],
+      "context": "De Duitse onderzeeër U-50 was een type VIIB U-boot van de Duitse Kriegsmarine tijdens de Tweede Wereldoorlog. Op 21 november 1936 werd zij op 3 november 1938 op de werven van Friedrich Krupp Germaniawerft AG in Kiel als werf nummer 585 ingeschreven.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "German submarine U-50 was commissioned.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120"
+        },
+        {
+          "title": "Wikipedia: German submarine U-50 (1939) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/German_submarine_U-50_(1939)"
+        }
+      ]
+    },
+    {
+      "section": "Overleden",
+      "headline": "Overleden op deze dag",
+      "location": "",
+      "body": [
+        "Douglas Fairbanks (56), Amerikaanse acteur en filmmaker (hartaanval)"
+      ],
+      "context": "",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "Died: Douglas Fairbanks, 56, American actor and filmmaker (heart attack)",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120"
+        }
+      ]
+    }
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/HMS_Duchess.jpg/960px-HMS_Duchess.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:HMS_Duchess.jpg",
+    "about": "HMS Duchess (H64)",
+    "credit": "Royal Navy official photographer",
+    "license": "Public domain",
+    "license_url": "",
+    "date": "1933",
+    "caption": "Royal Navy destroyer HMS Hertogin bij een boei",
+    "description_original": "Royal Navy destroyer HMS Duchess at a buoy"
+  }
+}
