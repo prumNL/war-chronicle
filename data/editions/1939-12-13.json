@@ -1,0 +1,63 @@
+{
+  "date": "1939-12-13",
+  "number": 104,
+  "articles": [
+    {
+      "section": "Duitsland en de Asmogendheden",
+      "headline": "Slag bij de rivierplaat: In Zuid-Amerikaanse wateren werd de Duitse kruiser Admiraal Graf…",
+      "location": "",
+      "body": [
+        "Slag bij de rivierplaat: In Zuid-Amerikaanse wateren werd de Duitse kruiser Admiraal Graf Spee ernstig beschadigd in een gevecht met de Britse oorlogsschepen Exeter, Ajax en Achilles."
+      ],
+      "context": "Op 13 december 1939 werd de Slag bij de River Plate in de Zuidelijke Atlantische Oceaan gevochten als de eerste Britse marineslag van de Tweede Wereldoorlog.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "Battle of the River Plate: In South American waters, the German cruiser Admiral Graf Spee was critically damaged in a battle with the British warships Exeter, Ajax and Achilles.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120"
+        },
+        {
+          "title": "Wikipedia: Battle of the River Plate (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_the_River_Plate"
+        }
+      ]
+    },
+    {
+      "section": "Pacific",
+      "headline": "Sovjet gevangene transport schip Indigirka liep aan de grond voor de Japanse kust…",
+      "location": "",
+      "body": [
+        "Sovjet gevangene transport schip Indigirka liep aan de grond voor de Japanse kust bij Sarufutsu terwijl het vervoer van vissers met gezinnen en gevangenen vrijgelaten voor oorlogsinspanning - 741 van ongeveer 1.500 personen aan boord omgekomen."
+      ],
+      "context": "SS Indigirka was een Amerikaans stoomschip dat diende in het Sovjet-Gulag-systeem en gevangenen vervoerde. Het werd in 1919 gelanceerd als SS Lake Galva.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "Soviet prisoner transport ship Indigirka ran aground off the Japanese coast near Sarufutsu while transporting fishermen with families and prisoners released for war effort - 741 of about 1,500 persons on board perished.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120"
+        },
+        {
+          "title": "Wikipedia: SS Indigirka (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/SS_Indigirka"
+        }
+      ]
+    }
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/DKM_Admiral_Graf_Spee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:DKM_Admiral_Graf_Spee.jpg",
+    "about": "Battle of the River Plate",
+    "credit": "Orginal link: http://www.iwmcollections.org.uk/media/images/Photographs/Image/A_000002.jpg",
+    "license": "Public domain",
+    "license_url": "",
+    "date": "",
+    "caption": "De Duitse gepantserde kruiser admiraal Graf Spee in vlammen op nadat hij in het rivierplateum van Montevideo, Uruguay, gezonken was.",
+    "description_original": "The German armored cruiser Admiral Graf Spee in flames after being scuttled in the River Plate Estuary off Montevideo, Uruguay."
+  }
+}

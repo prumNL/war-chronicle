@@ -1,0 +1,54 @@
+{
+  "date": "1939-12-13",
+  "edition_number": 104,
+  "source": {
+    "title": "Wikipedia: December 1939",
+    "url": "https://en.wikipedia.org/wiki/December_1939",
+    "permalink": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120",
+    "revid": 1380298120,
+    "license": "CC BY-SA 4.0",
+    "fetched": "2026-12-13T01:57:37+00:00"
+  },
+  "events": [
+    {
+      "kind": "event",
+      "text": "Battle of the River Plate: In South American waters, the German cruiser Admiral Graf Spee was critically damaged in a battle with the British warships Exeter, Ajax and Achilles.",
+      "links": [
+        {
+          "title": "Battle of the River Plate",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_the_River_Plate"
+        },
+        {
+          "title": "German cruiser Admiral Graf Spee",
+          "url": "https://en.wikipedia.org/wiki/German_cruiser_Admiral_Graf_Spee"
+        },
+        {
+          "title": "HMS Exeter (68)",
+          "url": "https://en.wikipedia.org/wiki/HMS_Exeter_(68)"
+        },
+        {
+          "title": "HMS Ajax (22)",
+          "url": "https://en.wikipedia.org/wiki/HMS_Ajax_(22)"
+        },
+        {
+          "title": "HMNZS Achilles (70)",
+          "url": "https://en.wikipedia.org/wiki/HMNZS_Achilles_(70)"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "Soviet prisoner transport ship Indigirka ran aground off the Japanese coast near Sarufutsu while transporting fishermen with families and prisoners released for war effort - 741 of about 1,500 persons on board perished.",
+      "links": [
+        {
+          "title": "SS Indigirka",
+          "url": "https://en.wikipedia.org/wiki/SS_Indigirka"
+        },
+        {
+          "title": "Sarufutsu, Hokkaido",
+          "url": "https://en.wikipedia.org/wiki/Sarufutsu,_Hokkaido"
+        }
+      ]
+    }
+  ]
+}
