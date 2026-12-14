@@ -1,0 +1,48 @@
+{
+  "date": "1939-12-14",
+  "edition_number": 105,
+  "source": {
+    "title": "Wikipedia: December 1939",
+    "url": "https://en.wikipedia.org/wiki/December_1939",
+    "permalink": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120",
+    "revid": 1380298120,
+    "license": "CC BY-SA 4.0",
+    "fetched": "2026-12-14T01:57:47+00:00"
+  },
+  "events": [
+    {
+      "kind": "event",
+      "text": "The Soviet Union was expelled from the League of Nations after it was declared the aggressor in the war with Finland. Of the main powers on the world stage Britain and France were now the only ones left in the League, since Germany, Italy and Japan had already quit and the United States never joined.",
+      "links": [
+        {
+          "title": "League of Nations",
+          "url": "https://en.wikipedia.org/wiki/League_of_Nations"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "The Norwegian pro-Nazi politician Vidkun Quisling met with Hitler and high-ranking members of the German military in Berlin as the Nazis investigated ways to go about occupying Norway.",
+      "links": [
+        {
+          "title": "Vidkun Quisling",
+          "url": "https://en.wikipedia.org/wiki/Vidkun_Quisling"
+        }
+      ]
+    },
+    {
+      "kind": "born",
+      "text": "Born: Ernie Davis, American football player, in New Salem-Buffington, Pennsylvania (d. 1963)",
+      "links": [
+        {
+          "title": "Ernie Davis",
+          "url": "https://en.wikipedia.org/wiki/Ernie_Davis"
+        },
+        {
+          "title": "New Salem-Buffington, Pennsylvania",
+          "url": "https://en.wikipedia.org/wiki/New_Salem-Buffington,_Pennsylvania"
+        }
+      ]
+    }
+  ]
+}

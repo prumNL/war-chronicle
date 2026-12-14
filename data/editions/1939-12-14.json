@@ -1,0 +1,63 @@
+{
+  "date": "1939-12-14",
+  "number": 105,
+  "articles": [
+    {
+      "section": "Pacific",
+      "headline": "De Sovjet-Unie werd verbannen uit de Liga van Naties nadat zij werd uitgeroepen…",
+      "location": "",
+      "body": [
+        "De Sovjet-Unie werd verbannen uit de Liga van Naties nadat zij werd uitgeroepen tot agressor in de oorlog met Finland. Van de belangrijkste mogendheden op het wereldtoneel waren Groot-Brittannië en Frankrijk nu de enige overgebleven in de League, aangezien Duitsland, Italië en Japan al waren gestopt en de Verenigde Staten nooit waren toegetreden."
+      ],
+      "context": "De Liga van Naties was de eerste internationale intergouvernementele organisatie waarvan de voornaamste missie was de wereldvrede te handhaven. Het werd opgericht op 10 januari 1920 door de Vredesconferentie van Parijs die de Eerste Wereldoorlog beëindigde.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "The Soviet Union was expelled from the League of Nations after it was declared the aggressor in the war with Finland. Of the main powers on the world stage Britain and France were now the only ones left in the League, since Germany, Italy and Japan had already quit and the United States never joined.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120"
+        },
+        {
+          "title": "Wikipedia: League of Nations (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/League_of_Nations"
+        }
+      ]
+    },
+    {
+      "section": "Duitsland en de Asmogendheden",
+      "headline": "De Noorse pro-Nazi politicus Vidkun Quisling ontmoette Hitler en hooggeplaatste leden…",
+      "location": "",
+      "body": [
+        "De Noorse pro-Nazi politicus Vidkun Quisling ontmoette Hitler en hooggeplaatste leden van het Duitse leger in Berlijn terwijl de nazi's manieren onderzochten om Noorwegen te bezetten."
+      ],
+      "context": "Vidkun Abraham Lauritz Jonssøn Quisling was een Noorse militaire officier, politicus en nazi-collaborateur die de marionettenregering van Noorwegen leidde tijdens de bezetting door nazi-Duitsland tijdens de Tweede Wereldoorlog.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "The Norwegian pro-Nazi politician Vidkun Quisling met with Hitler and high-ranking members of the German military in Berlin as the Nazis investigated ways to go about occupying Norway.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120"
+        },
+        {
+          "title": "Wikipedia: Vidkun Quisling (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Vidkun_Quisling"
+        }
+      ]
+    }
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/LN_member_states_animation.gif/960px-LN_member_states_animation.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:LN_member_states_animation.gif",
+    "about": "League of Nations",
+    "credit": "Maps & Lucy",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "date": "2009-11-24",
+    "caption": "Een bewegingskaart die de leden van de Volkerenbond in zijn geschiedenis weergeeft.  Wat is er aan de hand? Wat is er? *******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************",
+    "description_original": "A motion map depicting the members of the League of Nations throughout its history. العربية: خريطة العالم (1920-1945) تظهر الدول في عصبة الأمم عبر تاريخها. الأسود: دول أعضاء. الرمادي: دول خارج المنظمة. الأحمر: دول الانتداب Members Colonies of members Mandates Non-members Colonies of non-members"
+  }
+}
