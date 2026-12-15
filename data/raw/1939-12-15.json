@@ -1,0 +1,63 @@
+{
+  "date": "1939-12-15",
+  "edition_number": 106,
+  "source": {
+    "title": "Wikipedia: December 1939",
+    "url": "https://en.wikipedia.org/wiki/December_1939",
+    "permalink": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120",
+    "revid": 1380298120,
+    "license": "CC BY-SA 4.0",
+    "fetched": "2026-12-15T01:55:19+00:00"
+  },
+  "events": [
+    {
+      "kind": "event",
+      "text": "The epic historical romance film Gone with the Wind starring Vivien Leigh, Clark Gable, Leslie Howard and Olivia de Havilland premiered at Loew's Grand Theatre in Atlanta.",
+      "links": [
+        {
+          "title": "Gone with the Wind (film)",
+          "url": "https://en.wikipedia.org/wiki/Gone_with_the_Wind_(film)"
+        },
+        {
+          "title": "Vivien Leigh",
+          "url": "https://en.wikipedia.org/wiki/Vivien_Leigh"
+        },
+        {
+          "title": "Clark Gable",
+          "url": "https://en.wikipedia.org/wiki/Clark_Gable"
+        },
+        {
+          "title": "Leslie Howard (actor)",
+          "url": "https://en.wikipedia.org/wiki/Leslie_Howard_(actor)"
+        },
+        {
+          "title": "Olivia de Havilland",
+          "url": "https://en.wikipedia.org/wiki/Olivia_de_Havilland"
+        },
+        {
+          "title": "Loew's Grand Theatre",
+          "url": "https://en.wikipedia.org/wiki/Loew%27s_Grand_Theatre"
+        },
+        {
+          "title": "Atlanta",
+          "url": "https://en.wikipedia.org/wiki/Atlanta"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "The government of Uruguay gave the Admiral Graf Spee 72 hours to leave.",
+      "links": [
+        {
+          "title": "Uruguay",
+          "url": "https://en.wikipedia.org/wiki/Uruguay"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "Nylon yarn was manufactured for the first time.",
+      "links": []
+    }
+  ]
+}

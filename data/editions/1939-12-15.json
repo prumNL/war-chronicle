@@ -1,0 +1,30 @@
+{
+  "date": "1939-12-15",
+  "number": 106,
+  "articles": [
+    {
+      "section": "Internationale ontwikkelingen",
+      "headline": "De regering van Uruguay gaf de admiraal Graf Spee 72 uur om te vertrekken",
+      "location": "",
+      "body": [
+        "De regering van Uruguay gaf de admiraal Graf Spee 72 uur om te vertrekken."
+      ],
+      "context": "Uruguay is een land in Zuid-Amerika. Het grenst aan Argentinië in het westen en zuidwesten en Brazilië in het noorden en noordoosten, terwijl het grenst aan de Río de la Plata in het zuiden en de Atlantische Oceaan in het zuidoosten.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "The government of Uruguay gave the Admiral Graf Spee 72 hours to leave.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120"
+        },
+        {
+          "title": "Wikipedia: Uruguay (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Uruguay"
+        }
+      ]
+    }
+  ],
+  "photo": null
+}
