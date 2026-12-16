@@ -1,0 +1,30 @@
+{
+  "date": "1939-12-16",
+  "number": 107,
+  "articles": [
+    {
+      "section": "Duitsland en de Asmogendheden",
+      "headline": "Duitse onderzeeër U-64 kreeg opdracht",
+      "location": "",
+      "body": [
+        "Duitse onderzeeër U-64 kreeg opdracht."
+      ],
+      "context": "De Duitse onderzeeër U-64 was een type IXB U-boot van de Duitse Kriegsmarine tijdens de Tweede Wereldoorlog. Ze werd in juli 1937 door hen besteld.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "German submarine U-64 was commissioned.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120"
+        },
+        {
+          "title": "Wikipedia: German submarine U-64 (1939) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/German_submarine_U-64_(1939)"
+        }
+      ]
+    }
+  ],
+  "photo": null
+}

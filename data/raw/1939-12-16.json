@@ -1,0 +1,34 @@
+{
+  "date": "1939-12-16",
+  "edition_number": 107,
+  "source": {
+    "title": "Wikipedia: December 1939",
+    "url": "https://en.wikipedia.org/wiki/December_1939",
+    "permalink": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120",
+    "revid": 1380298120,
+    "license": "CC BY-SA 4.0",
+    "fetched": "2026-12-16T01:26:08+00:00"
+  },
+  "events": [
+    {
+      "kind": "event",
+      "text": "The 1st Battle of Summa began.",
+      "links": [
+        {
+          "title": "Battle of Summa",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Summa"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "German submarine U-64 was commissioned.",
+      "links": [
+        {
+          "title": "German submarine U-64 (1939)",
+          "url": "https://en.wikipedia.org/wiki/German_submarine_U-64_(1939)"
+        }
+      ]
+    }
+  ]
+}
