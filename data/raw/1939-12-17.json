@@ -1,0 +1,60 @@
+{
+  "date": "1939-12-17",
+  "edition_number": 108,
+  "source": {
+    "title": "Wikipedia: December 1939",
+    "url": "https://en.wikipedia.org/wiki/December_1939",
+    "permalink": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120",
+    "revid": 1380298120,
+    "license": "CC BY-SA 4.0",
+    "fetched": "2026-12-17T01:12:18+00:00"
+  },
+  "events": [
+    {
+      "kind": "event",
+      "text": "The German cruiser Admiral Graf Spee was scuttled in neutral waters near Montevideo as the time limit to leave port was running out. Captain Hans Langsdorff believed that British reinforcements were nearby and that he had used up too much fuel and ammunition to fight his way back to Germany.",
+      "links": [
+        {
+          "title": "German cruiser Admiral Graf Spee",
+          "url": "https://en.wikipedia.org/wiki/German_cruiser_Admiral_Graf_Spee"
+        },
+        {
+          "title": "Montevideo",
+          "url": "https://en.wikipedia.org/wiki/Montevideo"
+        },
+        {
+          "title": "Hans Langsdorff",
+          "url": "https://en.wikipedia.org/wiki/Hans_Langsdorff"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "The decision to occupy Denmark was taken in Berlin.",
+      "links": []
+    },
+    {
+      "kind": "event",
+      "text": "The first Canadian troops arrived in Britain.",
+      "links": []
+    },
+    {
+      "kind": "born",
+      "text": "Born: Eddie Kendricks, singer-songwriter (The Temptations), in Union Springs, Alabama (d. 1992)",
+      "links": [
+        {
+          "title": "Eddie Kendricks",
+          "url": "https://en.wikipedia.org/wiki/Eddie_Kendricks"
+        },
+        {
+          "title": "The Temptations",
+          "url": "https://en.wikipedia.org/wiki/The_Temptations"
+        },
+        {
+          "title": "Union Springs, Alabama",
+          "url": "https://en.wikipedia.org/wiki/Union_Springs,_Alabama"
+        }
+      ]
+    }
+  ]
+}

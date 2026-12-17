@@ -1,0 +1,59 @@
+{
+  "date": "1939-12-17",
+  "number": 108,
+  "articles": [
+    {
+      "section": "Duitsland en de Asmogendheden",
+      "headline": "De Duitse kruiser admiraal Graf Spee werd gesetteld in neutrale wateren in de buurt…",
+      "location": "",
+      "body": [
+        "De Duitse kruiser admiraal Graf Spee werd gesetteld in neutrale wateren in de buurt van Montevideo, omdat de termijn om de haven te verlaten opliep. Kapitein Hans Langsdorff geloofde dat Britse versterkingen in de buurt waren en dat hij teveel brandstof en munitie had verbruikt om terug te vechten naar Duitsland."
+      ],
+      "context": "Admiraal Graf Spee was een Duitse klasse Panzerschiff die diende met de Kriegsmarine van Nazi-Duitsland tijdens de Tweede Wereldoorlog. Het schip werd vernoemd naar admiraal Maximilian von Spee uit de Eerste Wereldoorlog, commandant van het Oost-Aziatische eskader dat de gevechten van Coronel en de Falklandeilanden voerde, waar hij in actie werd gedood.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "The German cruiser Admiral Graf Spee was scuttled in neutral waters near Montevideo as the time limit to leave port was running out. Captain Hans Langsdorff believed that British reinforcements were nearby and that he had used up too much fuel and ammunition to fight his way back to Germany.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120"
+        },
+        {
+          "title": "Wikipedia: German cruiser Admiral Graf Spee (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/German_cruiser_Admiral_Graf_Spee"
+        }
+      ]
+    },
+    {
+      "section": "Geallieerden",
+      "headline": "De eerste Canadese troepen arriveerden in Engeland",
+      "location": "",
+      "body": [
+        "De eerste Canadese troepen arriveerden in Engeland."
+      ],
+      "context": "",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "The first Canadian troops arrived in Britain.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120"
+        }
+      ]
+    }
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Bundesarchiv_DVM_10_Bild-23-63-06%2C_Panzerschiff_%22Admiral_Graf_Spee%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_DVM_10_Bild-23-63-06,_Panzerschiff_%22Admiral_Graf_Spee%22.jpg",
+    "about": "German cruiser Admiral Graf Spee",
+    "credit": "UnknownUnknown",
+    "license": "CC BY-SA 3.0 de",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "date": "1936date QS:P571,+1936-00-00T00:00:00Z/9",
+    "caption": "Voor documentaire doeleinden behield het Duitse Federale Archief vaak de originele beeldtitels, die onjuist, bevooroordeeld, verouderd of politiek extreem kunnen zijn.",
+    "description_original": "For documentary purposes the German Federal Archive often retained the original image captions, which may be erroneous, biased, obsolete or politically extreme. Panzerschiff \"Admiral Graf Spee\""
+  }
+}
