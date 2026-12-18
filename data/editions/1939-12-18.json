@@ -1,0 +1,105 @@
+{
+  "date": "1939-12-18",
+  "number": 109,
+  "articles": [
+    {
+      "section": "Westfront en Oostfront",
+      "headline": "Adolf Hitler sent Joseph Stalin a telegram on his sixtieth birthday wishing him \"good…",
+      "location": "",
+      "body": [
+        "Adolf Hitler sent Joseph Stalin a telegram on his sixtieth birthday wishing him \"good health and a happy future for the peoples of the friendly Soviet Union.\""
+      ],
+      "context": "Adolf Hitler was an Austrian-born German politician who was dictator of Germany in the Nazi era from 1933 until his suicide in 1945. He rose to power as the leader of the Nazi Party, becoming the chancellor of Germany in 1933 and then taking the title of Führer und Reichskanzler in 1934.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "Adolf Hitler sent Joseph Stalin a telegram on his sixtieth birthday wishing him \"good health and a happy future for the peoples of the friendly Soviet Union.\"",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120"
+        },
+        {
+          "title": "Wikipedia: Adolf Hitler (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Adolf_Hitler"
+        }
+      ]
+    },
+    {
+      "section": "Pacific",
+      "headline": "The Battle of Kunlun Pass began in the Second Sino-Japanese War",
+      "location": "",
+      "body": [
+        "The Battle of Kunlun Pass began in the Second Sino-Japanese War."
+      ],
+      "context": "The Battle of Kunlun Pass was a series of conflicts between the Imperial Japanese Army and the Chinese forces surrounding Kunlun Pass, a key strategic position in Guangxi province. The Japanese forces planned to cut off Chinese supply lines linking to French Indochina, but the Chinese forces managed to fight off the attacks.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "The Battle of Kunlun Pass began in the Second Sino-Japanese War.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120"
+        },
+        {
+          "title": "Wikipedia: Battle of Kunlun Pass (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Kunlun_Pass"
+        }
+      ]
+    },
+    {
+      "section": "Duitsland en de Asmogendheden",
+      "headline": "The Battle of the Heligoland Bight was fought in the skies over the Heligoland Bight…",
+      "location": "",
+      "body": [
+        "The Battle of the Heligoland Bight was fought in the skies over the Heligoland Bight in northern Germany."
+      ],
+      "context": "The Battle of the Heligoland Bight was the first \"named\" air battle of the Second World War, which began the longest air campaign of the war on 3 September 1939, the Defence of the Reich. After the declaration of war, RAF Bomber Command began operations against Nazi Germany but limited their attacks to those targets that were purely military and had little risk of civilian casualties.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "The Battle of the Heligoland Bight was fought in the skies over the Heligoland Bight in northern Germany.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120"
+        },
+        {
+          "title": "Wikipedia: Battle of the Heligoland Bight (1939) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_the_Heligoland_Bight_(1939)"
+        }
+      ]
+    },
+    {
+      "section": "Overleden",
+      "headline": "Overleden op deze dag",
+      "location": "",
+      "body": [
+        "Ernest Lawson (66), Canadian-American painter"
+      ],
+      "context": "",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "Died: Ernest Lawson, 66, Canadian-American painter",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120"
+        }
+      ]
+    }
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Adolf_Hitler_cropped_restored_3x4.jpg/960px-Adolf_Hitler_cropped_restored_3x4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Adolf_Hitler_cropped_restored_3x4.jpg",
+    "about": "Adolf Hitler",
+    "credit": "Unknown authorUnknown author",
+    "license": "CC BY-SA 3.0 de",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "date": "20 April 1937date QS:P571,+1937-04-20T00:00:00Z/11",
+    "caption": "For documentary purposes the German Federal Archive often retained the original image captions, which may be erroneous, biased, obsolete or politically extreme.",
+    "description_original": "For documentary purposes the German Federal Archive often retained the original image captions, which may be erroneous, biased, obsolete or politically extreme. Adolf Hitler ADN-ZB Mitch, national-sozialistischen Führer, Hauptkriegsverbrecher. geb. 20.4.1889 in Braunau (Inn), gest. (Selbstmord) 30.4.1945 in Berlin übernahm 1921 die Führung der NSDAP; stand im November 1923 an der Spitze eines gege"
+  }
+}

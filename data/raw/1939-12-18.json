@@ -1,0 +1,92 @@
+{
+  "date": "1939-12-18",
+  "edition_number": 109,
+  "source": {
+    "title": "Wikipedia: December 1939",
+    "url": "https://en.wikipedia.org/wiki/December_1939",
+    "permalink": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120",
+    "revid": 1380298120,
+    "license": "CC BY-SA 4.0",
+    "fetched": "2026-12-18T01:10:44+00:00"
+  },
+  "events": [
+    {
+      "kind": "event",
+      "text": "The Battle of the Heligoland Bight was fought in the skies over the Heligoland Bight in northern Germany.",
+      "links": [
+        {
+          "title": "Battle of the Heligoland Bight (1939)",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_the_Heligoland_Bight_(1939)"
+        },
+        {
+          "title": "Heligoland Bight",
+          "url": "https://en.wikipedia.org/wiki/Heligoland_Bight"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "The Battle of Kunlun Pass began in the Second Sino-Japanese War.",
+      "links": [
+        {
+          "title": "Battle of Kunlun Pass",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Kunlun_Pass"
+        },
+        {
+          "title": "Second Sino-Japanese War",
+          "url": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "Adolf Hitler sent Joseph Stalin a telegram on his sixtieth birthday wishing him \"good health and a happy future for the peoples of the friendly Soviet Union.\"",
+      "links": [
+        {
+          "title": "Adolf Hitler",
+          "url": "https://en.wikipedia.org/wiki/Adolf_Hitler"
+        },
+        {
+          "title": "Joseph Stalin",
+          "url": "https://en.wikipedia.org/wiki/Joseph_Stalin"
+        }
+      ]
+    },
+    {
+      "kind": "born",
+      "text": "Born: Alex Bennett, talk radio host, in San Francisco Michael Moorcock, science fiction and fantasy author, in London, England Harold E. Varmus, molecular biologist and Nobel laureate, in Oceanside, New York",
+      "links": [
+        {
+          "title": "Alex Bennett (broadcaster)",
+          "url": "https://en.wikipedia.org/wiki/Alex_Bennett_(broadcaster)"
+        },
+        {
+          "title": "San Francisco",
+          "url": "https://en.wikipedia.org/wiki/San_Francisco"
+        },
+        {
+          "title": "Michael Moorcock",
+          "url": "https://en.wikipedia.org/wiki/Michael_Moorcock"
+        },
+        {
+          "title": "Harold E. Varmus",
+          "url": "https://en.wikipedia.org/wiki/Harold_E._Varmus"
+        },
+        {
+          "title": "Oceanside, New York",
+          "url": "https://en.wikipedia.org/wiki/Oceanside,_New_York"
+        }
+      ]
+    },
+    {
+      "kind": "died",
+      "text": "Died: Ernest Lawson, 66, Canadian-American painter",
+      "links": [
+        {
+          "title": "Ernest Lawson",
+          "url": "https://en.wikipedia.org/wiki/Ernest_Lawson"
+        }
+      ]
+    }
+  ]
+}
