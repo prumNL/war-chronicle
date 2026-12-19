@@ -1,0 +1,48 @@
+{
+  "date": "1939-12-19",
+  "edition_number": 110,
+  "source": {
+    "title": "Wikipedia: December 1939",
+    "url": "https://en.wikipedia.org/wiki/December_1939",
+    "permalink": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120",
+    "revid": 1380298120,
+    "license": "CC BY-SA 4.0",
+    "fetched": "2026-12-19T01:09:54+00:00"
+  },
+  "events": [
+    {
+      "kind": "event",
+      "text": "The Anglo-French Supreme War Council met for the fourth time and decided to send help to Finland if requested, against the wishes of the neutral Scandinavian nations.",
+      "links": [
+        {
+          "title": "Anglo-French Supreme War Council",
+          "url": "https://en.wikipedia.org/wiki/Anglo-French_Supreme_War_Council"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "To avoid capture by the Royal Navy, the German ocean liner SS Columbus (1922) was scuttled by her own crew. 2 people died. The survivors were taken as rescued seamen, but not as PoWs (prisoners of war).",
+      "links": [
+        {
+          "title": "Royal Navy",
+          "url": "https://en.wikipedia.org/wiki/Royal_Navy"
+        },
+        {
+          "title": "SS Columbus (1922)",
+          "url": "https://en.wikipedia.org/wiki/SS_Columbus_(1922)"
+        }
+      ]
+    },
+    {
+      "kind": "died",
+      "text": "Died: Reginald F. Nicholson, 87, American naval officer",
+      "links": [
+        {
+          "title": "Reginald F. Nicholson",
+          "url": "https://en.wikipedia.org/wiki/Reginald_F._Nicholson"
+        }
+      ]
+    }
+  ]
+}

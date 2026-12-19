@@ -1,0 +1,82 @@
+{
+  "date": "1939-12-19",
+  "number": 110,
+  "articles": [
+    {
+      "section": "Geallieerden",
+      "headline": "To avoid capture by the Royal Navy, the German ocean liner SS Columbus (1922) was…",
+      "location": "",
+      "body": [
+        "To avoid capture by the Royal Navy, the German ocean liner SS Columbus (1922) was scuttled by her own crew. 2 people died. The survivors were taken as rescued seamen, but not as PoWs (prisoners of war)."
+      ],
+      "context": "The Royal Navy (RN) is the naval warfare force of the United Kingdom, responsible for defending the country, the Crown Dependencies, and the Overseas Territories from naval attack or invasion. It is a component of His Majesty's Naval Service, and its officers hold their commissions from the King.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "To avoid capture by the Royal Navy, the German ocean liner SS Columbus (1922) was scuttled by her own crew. 2 people died. The survivors were taken as rescued seamen, but not as PoWs (prisoners of war).",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120"
+        },
+        {
+          "title": "Wikipedia: Royal Navy (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Royal_Navy"
+        }
+      ]
+    },
+    {
+      "section": "Westfront en Oostfront",
+      "headline": "The Anglo-French Supreme War Council met for the fourth time and decided to send help to…",
+      "location": "",
+      "body": [
+        "The Anglo-French Supreme War Council met for the fourth time and decided to send help to Finland if requested, against the wishes of the neutral Scandinavian nations."
+      ],
+      "context": "The Anglo-French Supreme War Council was established to oversee joint military strategy at the start of the Second World War. Most of its deliberations took place during the period of the Phoney War, with its first meeting at Abbeville on 12 September 1939.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "The Anglo-French Supreme War Council met for the fourth time and decided to send help to Finland if requested, against the wishes of the neutral Scandinavian nations.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120"
+        },
+        {
+          "title": "Wikipedia: Anglo-French Supreme War Council (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Anglo-French_Supreme_War_Council"
+        }
+      ]
+    },
+    {
+      "section": "Overleden",
+      "headline": "Overleden op deze dag",
+      "location": "",
+      "body": [
+        "Reginald F. Nicholson (87), American naval officer"
+      ],
+      "context": "",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "Died: Reginald F. Nicholson, 87, American naval officer",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120"
+        }
+      ]
+    }
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Victory_Portsmouth_um_1900.jpg/960px-Victory_Portsmouth_um_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Victory_Portsmouth_um_1900.jpg",
+    "about": "Royal Navy",
+    "credit": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": "",
+    "date": "between 1890 and 1905date QS:P,+1500-00-00T00:00:00Z/6,P1319,+1890-00-00T00:00:00Z/9,P1326,+1905-00-00T00:00:00Z/9",
+    "caption": "The ‘’Victory’’ (Nelson's flagship), stern, Portsmouth, England",
+    "description_original": "The ‘’Victory’’ (Nelson's flagship), stern, Portsmouth, England"
+  }
+}
