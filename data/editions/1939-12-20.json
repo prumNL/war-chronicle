@@ -1,0 +1,26 @@
+{
+  "date": "1939-12-20",
+  "number": 111,
+  "articles": [
+    {
+      "section": "Overleden",
+      "headline": "Overleden op deze dag",
+      "location": "",
+      "body": [
+        "Hans Langsdorff (45), German captain of the Admiral Graf Spee (suicide)"
+      ],
+      "context": "",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "Died: Hans Langsdorff, 45, German captain of the Admiral Graf Spee (suicide)",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120"
+        }
+      ]
+    }
+  ],
+  "photo": null
+}

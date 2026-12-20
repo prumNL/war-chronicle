@@ -986,6 +986,14 @@
     "Overleden",
     "Westfront en Oostfront"
    ]
+  },
+  {
+   "date": "1939-12-20",
+   "number": 111,
+   "headline": "Overleden op deze dag",
+   "topics": [
+    "Overleden"
+   ]
   }
  ]
 }

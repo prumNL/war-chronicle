@@ -1,0 +1,42 @@
+{
+  "date": "1939-12-20",
+  "edition_number": 111,
+  "source": {
+    "title": "Wikipedia: December 1939",
+    "url": "https://en.wikipedia.org/wiki/December_1939",
+    "permalink": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1380298120",
+    "revid": 1380298120,
+    "license": "CC BY-SA 4.0",
+    "fetched": "2026-12-20T01:08:24+00:00"
+  },
+  "events": [
+    {
+      "kind": "event",
+      "text": "A fundraising rally for the Finnish Relief Fund called \"Let's Help Finland\" was held at Madison Square Garden in New York. Herbert Hoover made a speech at the event which was also broadcast to the American people.",
+      "links": [
+        {
+          "title": "Finnish Relief Fund",
+          "url": "https://en.wikipedia.org/wiki/Finnish_Relief_Fund"
+        },
+        {
+          "title": "Madison Square Garden (1925)",
+          "url": "https://en.wikipedia.org/wiki/Madison_Square_Garden_(1925)"
+        },
+        {
+          "title": "Herbert Hoover",
+          "url": "https://en.wikipedia.org/wiki/Herbert_Hoover"
+        }
+      ]
+    },
+    {
+      "kind": "died",
+      "text": "Died: Hans Langsdorff, 45, German captain of the Admiral Graf Spee (suicide)",
+      "links": [
+        {
+          "title": "Hans Langsdorff",
+          "url": "https://en.wikipedia.org/wiki/Hans_Langsdorff"
+        }
+      ]
+    }
+  ]
+}
