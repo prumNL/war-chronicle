@@ -1,0 +1,43 @@
+{
+  "date": "1939-12-21",
+  "edition_number": 112,
+  "source": {
+    "title": "Wikipedia: December 1939",
+    "url": "https://en.wikipedia.org/wiki/December_1939",
+    "permalink": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1392578506",
+    "revid": 1392578506,
+    "license": "CC BY-SA 4.0",
+    "fetched": "2026-12-21T01:40:22+00:00"
+  },
+  "events": [
+    {
+      "kind": "event",
+      "text": "In the face of strong Finnish resistance, the Soviet Union halted large-scale operations in order to bring in more resources before attempting a new offensive.",
+      "links": []
+    },
+    {
+      "kind": "event",
+      "text": "The cantata Zdravitsa (A Toast!) by Sergei Prokofiev was performed for the first time in Moscow.",
+      "links": [
+        {
+          "title": "Zdravitsa (Prokofiev)",
+          "url": "https://en.wikipedia.org/wiki/Zdravitsa_(Prokofiev)"
+        },
+        {
+          "title": "Sergei Prokofiev",
+          "url": "https://en.wikipedia.org/wiki/Sergei_Prokofiev"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "German submarine U-62 was commissioned.",
+      "links": [
+        {
+          "title": "German submarine U-62 (1939)",
+          "url": "https://en.wikipedia.org/wiki/German_submarine_U-62_(1939)"
+        }
+      ]
+    }
+  ]
+}

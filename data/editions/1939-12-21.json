@@ -1,0 +1,49 @@
+{
+  "date": "1939-12-21",
+  "number": 112,
+  "articles": [
+    {
+      "section": "Westfront en Oostfront",
+      "headline": "In the face of strong Finnish resistance",
+      "location": "",
+      "body": [
+        "In the face of strong Finnish resistance, the Soviet Union halted large-scale operations in order to bring in more resources before attempting a new offensive."
+      ],
+      "context": "",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "In the face of strong Finnish resistance, the Soviet Union halted large-scale operations in order to bring in more resources before attempting a new offensive.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1392578506"
+        }
+      ]
+    },
+    {
+      "section": "Duitsland en de Asmogendheden",
+      "headline": "German submarine U-62 was commissioned",
+      "location": "",
+      "body": [
+        "German submarine U-62 was commissioned."
+      ],
+      "context": "German submarine U-62 was a Type IIC, U-boat of Nazi Germany's Kriegsmarine that served in World War II built by Deutsche Werke AG, Kiel and commissioned on 21 December 1939.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "German submarine U-62 was commissioned.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1392578506"
+        },
+        {
+          "title": "Wikipedia: German submarine U-62 (1939) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/German_submarine_U-62_(1939)"
+        }
+      ]
+    }
+  ],
+  "photo": null
+}
