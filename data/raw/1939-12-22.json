@@ -1,0 +1,90 @@
+{
+  "date": "1939-12-22",
+  "edition_number": 113,
+  "source": {
+    "title": "Wikipedia: December 1939",
+    "url": "https://en.wikipedia.org/wiki/December_1939",
+    "permalink": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1392578506",
+    "revid": 1392578506,
+    "license": "CC BY-SA 4.0",
+    "fetched": "2026-12-22T01:16:15+00:00"
+  },
+  "events": [
+    {
+      "kind": "event",
+      "text": "The 1st Battle of Summa ended in Finnish victory.",
+      "links": [
+        {
+          "title": "Battle of Summa",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Summa"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "Many Indian Muslims celebrated a \"Day of Deliverance\" celebrating the resignation of members of the Indian National Congress from government offices in protest over not being consulted over India's decision to enter the war.",
+      "links": [
+        {
+          "title": "Day of Deliverance (India)",
+          "url": "https://en.wikipedia.org/wiki/Day_of_Deliverance_(India)"
+        },
+        {
+          "title": "Indian National Congress",
+          "url": "https://en.wikipedia.org/wiki/Indian_National_Congress"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "Two express trains collided in Magdeburg, Germany, killing at least 132 people.",
+      "links": [
+        {
+          "title": "Magdeburg",
+          "url": "https://en.wikipedia.org/wiki/Magdeburg"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "The animated feature film Gulliver's Travels, loosely based on the Jonathan Swift story of the same name, was released.",
+      "links": [
+        {
+          "title": "Gulliver's Travels (1939 film)",
+          "url": "https://en.wikipedia.org/wiki/Gulliver%27s_Travels_(1939_film)"
+        },
+        {
+          "title": "Jonathan Swift",
+          "url": "https://en.wikipedia.org/wiki/Jonathan_Swift"
+        },
+        {
+          "title": "Gulliver's Travels",
+          "url": "https://en.wikipedia.org/wiki/Gulliver%27s_Travels"
+        }
+      ]
+    },
+    {
+      "kind": "born",
+      "text": "Born: Al Ferrara, baseball player, in Brooklyn, New York (d. 2024)",
+      "links": [
+        {
+          "title": "Al Ferrara",
+          "url": "https://en.wikipedia.org/wiki/Al_Ferrara"
+        },
+        {
+          "title": "Brooklyn",
+          "url": "https://en.wikipedia.org/wiki/Brooklyn"
+        }
+      ]
+    },
+    {
+      "kind": "died",
+      "text": "Died: Ma Rainey, 53, American blues singer (heart attack)",
+      "links": [
+        {
+          "title": "Ma Rainey",
+          "url": "https://en.wikipedia.org/wiki/Ma_Rainey"
+        }
+      ]
+    }
+  ]
+}

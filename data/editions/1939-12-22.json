@@ -1,0 +1,82 @@
+{
+  "date": "1939-12-22",
+  "number": 113,
+  "articles": [
+    {
+      "section": "Duitsland en de Asmogendheden",
+      "headline": "Two express trains collided in Magdeburg, Germany, killing at least 132 people",
+      "location": "",
+      "body": [
+        "Two express trains collided in Magdeburg, Germany, killing at least 132 people."
+      ],
+      "context": "Magdeburg is the capital and most populous city of the German state of Saxony-Anhalt. The city is on the Elbe river.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "Two express trains collided in Magdeburg, Germany, killing at least 132 people.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1392578506"
+        },
+        {
+          "title": "Wikipedia: Magdeburg (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Magdeburg"
+        }
+      ]
+    },
+    {
+      "section": "Internationale ontwikkelingen",
+      "headline": "Many Indian Muslims celebrated a \"Day of Deliverance\" celebrating the resignation of…",
+      "location": "",
+      "body": [
+        "Many Indian Muslims celebrated a \"Day of Deliverance\" celebrating the resignation of members of the Indian National Congress from government offices in protest over not being consulted over India's decision to enter the war."
+      ],
+      "context": "\nThe Day of Deliverance was a celebration day marked by the All-India Muslim League and others on 22 December 1939 during the Indian independence movement. It was led by the Muslim League's president Muhammad Ali Jinnah and was intended to celebrate the resignation of all members of the rival Indian National Congress party from provincial and central offices in protest over their not having been consulted over the decision to enter World War II alongside Britain.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "Many Indian Muslims celebrated a \"Day of Deliverance\" celebrating the resignation of members of the Indian National Congress from government offices in protest over not being consulted over India's decision to enter the war.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1392578506"
+        },
+        {
+          "title": "Wikipedia: Day of Deliverance (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Day_of_Deliverance_(India)"
+        }
+      ]
+    },
+    {
+      "section": "Overleden",
+      "headline": "Overleden op deze dag",
+      "location": "",
+      "body": [
+        "Ma Rainey (53), American blues singer (heart attack)"
+      ],
+      "context": "",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "Died: Ma Rainey, 53, American blues singer (heart attack)",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1392578506"
+        }
+      ]
+    }
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Aerial_view_of_Magdeburg.jpg/960px-Aerial_view_of_Magdeburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Magdeburg.jpg",
+    "about": "Magdeburg",
+    "credit": "Olivier Cleynen",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "date": "2020-07-30 17:02:56",
+    "caption": "Aerial view of Magdeburg, seen from above Stadtpark",
+    "description_original": "Aerial view of Magdeburg, seen from above Stadtpark"
+  }
+}
