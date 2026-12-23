@@ -1,0 +1,59 @@
+{
+  "date": "1939-12-23",
+  "number": 114,
+  "articles": [
+    {
+      "section": "Geallieerden",
+      "headline": "The British formed Military Intelligence Section 9 (MI9) to aid resistance fighters",
+      "location": "",
+      "body": [
+        "The British formed Military Intelligence Section 9 (MI9) to aid resistance fighters, downed airmen, and prisoners of war in Nazi-occupied countries."
+      ],
+      "context": "MI9, the British Directorate of Military Intelligence Section 9, was a secret department of the War Office between 1939 and 1945. During World War II it had two principal tasks: assisting in the escape of Allied prisoners of war (POWs) held by the Axis countries, especially Nazi Germany; and helping Allied military personnel, especially downed airmen, evade capture after they were shot down or trapped behind enemy lines in Axis-occupied countries.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "The British formed Military Intelligence Section 9 (MI9) to aid resistance fighters, downed airmen, and prisoners of war in Nazi-occupied countries.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1392578506"
+        },
+        {
+          "title": "Wikipedia: MI9 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/MI9"
+        }
+      ]
+    },
+    {
+      "section": "Overleden",
+      "headline": "Overleden op deze dag",
+      "location": "",
+      "body": [
+        "Anthony Fokker (49), Dutch aviation pioneer and aircraft manufacturer"
+      ],
+      "context": "",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "Died: Anthony Fokker, 49, Dutch aviation pioneer and aircraft manufacturer",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1392578506"
+        }
+      ]
+    }
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Brits_model_onderdeelsembleem_van_de_MI9%2C_Intelligence_School%2C_SOE_-_Airborne_Museum_Hartenstein_07E478.jpg/960px-Brits_model_onderdeelsembleem_van_de_MI9%2C_Intelligence_School%2C_SOE_-_Airborne_Museum_Hartenstein_07E478.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Brits_model_onderdeelsembleem_van_de_MI9,_Intelligence_School,_SOE_-_Airborne_Museum_Hartenstein_07E478.jpg",
+    "about": "MI9",
+    "credit": "Chris Booms",
+    "license": "Public domain",
+    "license_url": "",
+    "date": "Taken on 3 March 2023",
+    "caption": "Object photograph, Airborne Museum Hartenstein, object number 07E478.",
+    "description_original": "Object photograph, Airborne Museum Hartenstein, object number 07E478."
+  }
+}
