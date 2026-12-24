@@ -1,0 +1,52 @@
+{
+  "date": "1939-12-24",
+  "edition_number": 115,
+  "source": {
+    "title": "Wikipedia: December 1939",
+    "url": "https://en.wikipedia.org/wiki/December_1939",
+    "permalink": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1392578506",
+    "revid": 1392578506,
+    "license": "CC BY-SA 4.0",
+    "fetched": "2026-12-24T06:06:55+00:00"
+  },
+  "events": [
+    {
+      "kind": "event",
+      "text": "Pope Pius XII gave a Christmas address to 25 cardinals in which he offered a five-point program as a basis for negotiating a \"just and honorable peace.\"",
+      "links": [
+        {
+          "title": "Pope Pius XII",
+          "url": "https://en.wikipedia.org/wiki/Pope_Pius_XII"
+        }
+      ]
+    },
+    {
+      "kind": "born",
+      "text": "Born: Christiane Schmidtmer, actress and model, in Mannheim, Germany (d. 2003)",
+      "links": [
+        {
+          "title": "Christiane Schmidtmer",
+          "url": "https://en.wikipedia.org/wiki/Christiane_Schmidtmer"
+        },
+        {
+          "title": "Mannheim",
+          "url": "https://en.wikipedia.org/wiki/Mannheim"
+        }
+      ]
+    },
+    {
+      "kind": "born",
+      "text": "Born: Dean Corll, serial killer, in Fort Wayne, Indiana (d. 1973)",
+      "links": [
+        {
+          "title": "Dean Corll",
+          "url": "https://en.wikipedia.org/wiki/Dean_Corll"
+        },
+        {
+          "title": "Fort Wayne, Indiana",
+          "url": "https://en.wikipedia.org/wiki/Fort_Wayne,_Indiana"
+        }
+      ]
+    }
+  ]
+}
