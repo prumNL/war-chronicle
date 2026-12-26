@@ -1,0 +1,40 @@
+{
+  "date": "1939-12-26",
+  "number": 117,
+  "articles": [
+    {
+      "section": "Geallieerden",
+      "headline": "Wawer massacre: 107 Polish civilians murdered by the German occupiers in Wawer",
+      "location": "",
+      "body": [
+        "Wawer massacre: 107 Polish civilians murdered by the German occupiers in Wawer, suburb of Warsaw on the night of 26 to 27 December 1939."
+      ],
+      "context": "The Wawer massacre refers to the execution of 107 Polish civilians on the night of 26 to 27 December 1939 by the German occupiers of Wawer, Poland. The execution was a response to the killing of two German soldiers in a shootout by two petty criminals.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "Wawer massacre: 107 Polish civilians murdered by the German occupiers in Wawer, suburb of Warsaw on the night of 26 to 27 December 1939.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1392578506"
+        },
+        {
+          "title": "Wikipedia: Wawer massacre (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Wawer_massacre"
+        }
+      ]
+    }
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Egzekucja_w_Wawrze.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Egzekucja_w_Wawrze.jpg",
+    "about": "Wawer massacre",
+    "credit": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": "",
+    "date": "1939-12",
+    "caption": "Egzekucja Polaków przez Niemców podczas II wojny światowej w Wawrze.",
+    "description_original": "Egzekucja Polaków przez Niemców podczas II wojny światowej w Wawrze."
+  }
+}

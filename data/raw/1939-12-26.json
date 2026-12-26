@@ -1,0 +1,60 @@
+{
+  "date": "1939-12-26",
+  "edition_number": 117,
+  "source": {
+    "title": "Wikipedia: December 1939",
+    "url": "https://en.wikipedia.org/wiki/December_1939",
+    "permalink": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1392578506",
+    "revid": 1392578506,
+    "license": "CC BY-SA 4.0",
+    "fetched": "2026-12-26T05:55:12+00:00"
+  },
+  "events": [
+    {
+      "kind": "event",
+      "text": "The first Royal Australian Air Force squadron, No. 10 Squadron RAAF, arrived in Britain.",
+      "links": [
+        {
+          "title": "Royal Australian Air Force",
+          "url": "https://en.wikipedia.org/wiki/Royal_Australian_Air_Force"
+        },
+        {
+          "title": "No. 10 Squadron RAAF",
+          "url": "https://en.wikipedia.org/wiki/No._10_Squadron_RAAF"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "Wawer massacre: 107 Polish civilians murdered by the German occupiers in Wawer, suburb of Warsaw on the night of 26 to 27 December 1939.",
+      "links": [
+        {
+          "title": "Wawer massacre",
+          "url": "https://en.wikipedia.org/wiki/Wawer_massacre"
+        },
+        {
+          "title": "Wawer",
+          "url": "https://en.wikipedia.org/wiki/Wawer"
+        },
+        {
+          "title": "Warsaw",
+          "url": "https://en.wikipedia.org/wiki/Warsaw"
+        }
+      ]
+    },
+    {
+      "kind": "born",
+      "text": "Born: Phil Spector, record producer, in the Bronx, New York (d. 2021)",
+      "links": [
+        {
+          "title": "Phil Spector",
+          "url": "https://en.wikipedia.org/wiki/Phil_Spector"
+        },
+        {
+          "title": "The Bronx",
+          "url": "https://en.wikipedia.org/wiki/The_Bronx"
+        }
+      ]
+    }
+  ]
+}
