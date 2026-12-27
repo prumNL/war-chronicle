@@ -1,0 +1,70 @@
+{
+  "date": "1939-12-27",
+  "edition_number": 118,
+  "source": {
+    "title": "Wikipedia: December 1939",
+    "url": "https://en.wikipedia.org/wiki/December_1939",
+    "permalink": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1392578506",
+    "revid": 1392578506,
+    "license": "CC BY-SA 4.0",
+    "fetched": "2026-12-27T05:46:56+00:00"
+  },
+  "events": [
+    {
+      "kind": "event",
+      "text": "The 7.8 Mw Erzincan earthquake shook eastern Turkey with a maximum Mercalli intensity of XII (Extreme). More than 32,000 people were killed and about 100,000 were injured.",
+      "links": [
+        {
+          "title": "1939 Erzincan earthquake",
+          "url": "https://en.wikipedia.org/wiki/1939_Erzincan_earthquake"
+        },
+        {
+          "title": "Turkey",
+          "url": "https://en.wikipedia.org/wiki/Turkey"
+        },
+        {
+          "title": "Mercalli intensity scale",
+          "url": "https://en.wikipedia.org/wiki/Mercalli_intensity_scale"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "The Battles of Kelja and Taipale ended in Finnish victories.",
+      "links": [
+        {
+          "title": "Battle of Kelja",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Kelja"
+        },
+        {
+          "title": "Battle of Taipale",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Taipale"
+        }
+      ]
+    },
+    {
+      "kind": "born",
+      "text": "Born: John Amos, actor, in Newark, New Jersey (d. 2024)",
+      "links": [
+        {
+          "title": "John Amos",
+          "url": "https://en.wikipedia.org/wiki/John_Amos"
+        },
+        {
+          "title": "Newark, New Jersey",
+          "url": "https://en.wikipedia.org/wiki/Newark,_New_Jersey"
+        }
+      ]
+    },
+    {
+      "kind": "died",
+      "text": "Died: Rinaldo Cuneo, 62, American painter",
+      "links": [
+        {
+          "title": "Rinaldo Cuneo",
+          "url": "https://en.wikipedia.org/wiki/Rinaldo_Cuneo"
+        }
+      ]
+    }
+  ]
+}

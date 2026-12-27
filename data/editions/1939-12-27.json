@@ -1,0 +1,59 @@
+{
+  "date": "1939-12-27",
+  "number": 118,
+  "articles": [
+    {
+      "section": "Internationale ontwikkelingen",
+      "headline": "The 7.8 Mw Erzincan earthquake shook eastern Turkey with a maximum Mercalli intensity of…",
+      "location": "",
+      "body": [
+        "The 7.8 Mw Erzincan earthquake shook eastern Turkey with a maximum Mercalli intensity of XII (Extreme). More than 32,000 people were killed and about 100,000 were injured."
+      ],
+      "context": "An earthquake struck Turkey's eastern Erzincan Province at 1:57:23 a.m. on 27 December 1939 local time with a moment magnitude (Mw) of 7.8 and maximum Mercalli intensity of XII (Extreme). It is tied with the 2023 Turkey–Syria earthquakes as the most powerful earthquake in Turkey to be recorded by instruments.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "The 7.8 Mw Erzincan earthquake shook eastern Turkey with a maximum Mercalli intensity of XII (Extreme). More than 32,000 people were killed and about 100,000 were injured.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1392578506"
+        },
+        {
+          "title": "Wikipedia: 1939 Erzincan earthquake (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/1939_Erzincan_earthquake"
+        }
+      ]
+    },
+    {
+      "section": "Overleden",
+      "headline": "Overleden op deze dag",
+      "location": "",
+      "body": [
+        "Rinaldo Cuneo (62), American painter"
+      ],
+      "context": "",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "Died: Rinaldo Cuneo, 62, American painter",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1392578506"
+        }
+      ]
+    }
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Historical_peninsula_and_modern_skyline_of_Istanbul.jpg/960px-Historical_peninsula_and_modern_skyline_of_Istanbul.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Historical_peninsula_and_modern_skyline_of_Istanbul.jpg",
+    "about": "Turkey",
+    "credit": "Hunanuk",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2022-07-19 20:04:35",
+    "caption": "Aerial view of the historical peninsula and modern skyline of Istanbul",
+    "description_original": "Aerial view of the historical peninsula and modern skyline of Istanbul"
+  }
+}
