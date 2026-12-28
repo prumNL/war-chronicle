@@ -1,0 +1,86 @@
+{
+  "date": "1939-12-28",
+  "edition_number": 119,
+  "source": {
+    "title": "Wikipedia: December 1939",
+    "url": "https://en.wikipedia.org/wiki/December_1939",
+    "permalink": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1392578506",
+    "revid": 1392578506,
+    "license": "CC BY-SA 4.0",
+    "fetched": "2026-12-28T06:35:54+00:00"
+  },
+  "events": [
+    {
+      "kind": "event",
+      "text": "The German submarine U-30 spotted the British battleship HMS Barham west of the Butt of Lewis in the Outer Hebrides and hit it with a torpedo. Four crew members were killed but the Barham was able to make it back to Liverpool where it underwent six months of repairs.",
+      "links": [
+        {
+          "title": "German submarine U-30 (1936)",
+          "url": "https://en.wikipedia.org/wiki/German_submarine_U-30_(1936)"
+        },
+        {
+          "title": "HMS Barham (04)",
+          "url": "https://en.wikipedia.org/wiki/HMS_Barham_(04)"
+        },
+        {
+          "title": "Butt of Lewis",
+          "url": "https://en.wikipedia.org/wiki/Butt_of_Lewis"
+        },
+        {
+          "title": "Outer Hebrides",
+          "url": "https://en.wikipedia.org/wiki/Outer_Hebrides"
+        },
+        {
+          "title": "Liverpool",
+          "url": "https://en.wikipedia.org/wiki/Liverpool"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "The British Minister of Food W.S. Morrison announced that starting January 8, rationing would be expanded to include butter, bacon, ham and sugar.",
+      "links": [
+        {
+          "title": "Minister of Food (United Kingdom)",
+          "url": "https://en.wikipedia.org/wiki/Minister_of_Food_(United_Kingdom)"
+        },
+        {
+          "title": "William Morrison, 1st Viscount Dunrossil",
+          "url": "https://en.wikipedia.org/wiki/William_Morrison,_1st_Viscount_Dunrossil"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "Issue #52 of More Fun Comics (cover date February 1940) was published, featuring the first appearance of the Spectre.",
+      "links": [
+        {
+          "title": "More Fun Comics",
+          "url": "https://en.wikipedia.org/wiki/More_Fun_Comics"
+        },
+        {
+          "title": "Cover date",
+          "url": "https://en.wikipedia.org/wiki/Cover_date"
+        },
+        {
+          "title": "First appearance",
+          "url": "https://en.wikipedia.org/wiki/First_appearance"
+        },
+        {
+          "title": "Spectre (DC Comics character)",
+          "url": "https://en.wikipedia.org/wiki/Spectre_(DC_Comics_character)"
+        }
+      ]
+    },
+    {
+      "kind": "born",
+      "text": "Born: Yehoram Gaon, Israeli actor and singer",
+      "links": [
+        {
+          "title": "Yehoram Gaon",
+          "url": "https://en.wikipedia.org/wiki/Yehoram_Gaon"
+        }
+      ]
+    }
+  ]
+}

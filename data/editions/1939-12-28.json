@@ -1,0 +1,63 @@
+{
+  "date": "1939-12-28",
+  "number": 119,
+  "articles": [
+    {
+      "section": "Duitsland en de Asmogendheden",
+      "headline": "The German submarine U-30 spotted the British battleship HMS Barham west of the Butt of…",
+      "location": "",
+      "body": [
+        "The German submarine U-30 spotted the British battleship HMS Barham west of the Butt of Lewis in the Outer Hebrides and hit it with a torpedo. Four crew members were killed but the Barham was able to make it back to Liverpool where it underwent six months of repairs."
+      ],
+      "context": "German submarine U-30 was a Type VIIA U-boat of Nazi Germany's Kriegsmarine that served during World War II. She was ordered in April 1935 in violation of the Treaty of Versailles, which prevented the construction and commissioning of any U-boats for the German navy, and as part of the German naval rearmament program known as Plan Z.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "The German submarine U-30 spotted the British battleship HMS Barham west of the Butt of Lewis in the Outer Hebrides and hit it with a torpedo. Four crew members were killed but the Barham was able to make it back to Liverpool where it underwent six months of repairs.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1392578506"
+        },
+        {
+          "title": "Wikipedia: German submarine U-30 (1936) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/German_submarine_U-30_(1936)"
+        }
+      ]
+    },
+    {
+      "section": "Geallieerden",
+      "headline": "The British Minister of Food W.S",
+      "location": "",
+      "body": [
+        "The British Minister of Food W.S. Morrison announced that starting January 8, rationing would be expanded to include butter, bacon, ham and sugar."
+      ],
+      "context": "The Minister of Food Control (1916–1921) and the Minister of Food (1939–1958) were British government ministerial posts separated from that of the Minister of Agriculture. In the Great War the Ministry sponsored a network of canteens known as \"National Kitchens\".",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "The British Minister of Food W.S. Morrison announced that starting January 8, rationing would be expanded to include butter, bacon, ham and sugar.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1392578506"
+        },
+        {
+          "title": "Wikipedia: Minister of Food (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Minister_of_Food_(United_Kingdom)"
+        }
+      ]
+    }
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/U-33_-_Unterseeboot_%281936%29_in_Brockhaus_1937.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:U-33_-_Unterseeboot_(1936)_in_Brockhaus_1937.jpg",
+    "about": "German submarine U-30 (1936)",
+    "credit": "scan: Julo",
+    "license": "Public domain",
+    "license_url": "",
+    "date": "1937, scan: 2010",
+    "caption": "German submarine \"U-33\" (1936)",
+    "description_original": "German submarine \"U-33\" (1936)"
+  }
+}
