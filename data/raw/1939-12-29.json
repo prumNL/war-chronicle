@@ -1,0 +1,52 @@
+{
+  "date": "1939-12-29",
+  "edition_number": 120,
+  "source": {
+    "title": "Wikipedia: December 1939",
+    "url": "https://en.wikipedia.org/wiki/December_1939",
+    "permalink": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1392578506",
+    "revid": 1392578506,
+    "license": "CC BY-SA 4.0",
+    "fetched": "2026-12-29T07:09:27+00:00"
+  },
+  "events": [
+    {
+      "kind": "event",
+      "text": "The Consolidated B-24 Liberator heavy bomber prototype had its first flight in the United States.",
+      "links": [
+        {
+          "title": "Consolidated B-24 Liberator",
+          "url": "https://en.wikipedia.org/wiki/Consolidated_B-24_Liberator"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "The historical drama film The Hunchback of Notre Dame was released in the United States.",
+      "links": [
+        {
+          "title": "The Hunchback of Notre Dame (1939 film)",
+          "url": "https://en.wikipedia.org/wiki/The_Hunchback_of_Notre_Dame_(1939_film)"
+        }
+      ]
+    },
+    {
+      "kind": "died",
+      "text": "Died: Robert Edwin Bush, 84, English cricketer and explorer; Kelly Miller, 76, African-American mathematician, sociologist and writer; Madeleine Pelletier, 65, French physician, feminist and activist",
+      "links": [
+        {
+          "title": "Robert Edwin Bush",
+          "url": "https://en.wikipedia.org/wiki/Robert_Edwin_Bush"
+        },
+        {
+          "title": "Kelly Miller (scientist)",
+          "url": "https://en.wikipedia.org/wiki/Kelly_Miller_(scientist)"
+        },
+        {
+          "title": "Madeleine Pelletier",
+          "url": "https://en.wikipedia.org/wiki/Madeleine_Pelletier"
+        }
+      ]
+    }
+  ]
+}

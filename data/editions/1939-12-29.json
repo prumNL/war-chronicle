@@ -1,0 +1,59 @@
+{
+  "date": "1939-12-29",
+  "number": 120,
+  "articles": [
+    {
+      "section": "Internationale ontwikkelingen",
+      "headline": "The Consolidated B-24 Liberator heavy bomber prototype had its first flight in the United…",
+      "location": "",
+      "body": [
+        "The Consolidated B-24 Liberator heavy bomber prototype had its first flight in the United States."
+      ],
+      "context": "The Consolidated B-24 Liberator is an American heavy bomber, designed by Consolidated Aircraft of San Diego, California. It was known within the company as the Model 32, and some initial production aircraft were laid down as export models designated as various LB-30s, in the Land Bomber design category.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "The Consolidated B-24 Liberator heavy bomber prototype had its first flight in the United States.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1392578506"
+        },
+        {
+          "title": "Wikipedia: Consolidated B-24 Liberator (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Consolidated_B-24_Liberator"
+        }
+      ]
+    },
+    {
+      "section": "Overleden",
+      "headline": "Overleden op deze dag",
+      "location": "",
+      "body": [
+        "Robert Edwin Bush (84), English cricketer and explorer; Kelly Miller, 76, African-American mathematician, sociologist and writer; Madeleine Pelletier, 65, French physician, feminist and activist"
+      ],
+      "context": "",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "Died: Robert Edwin Bush, 84, English cricketer and explorer; Kelly Miller, 76, African-American mathematician, sociologist and writer; Madeleine Pelletier, 65, French physician, feminist and activist",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1392578506"
+        }
+      ]
+    }
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/B24J-The_Dragon_And_His_Tail.jpg/960px-B24J-The_Dragon_And_His_Tail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:B24J-The_Dragon_And_His_Tail.jpg",
+    "about": "Consolidated B-24 Liberator",
+    "credit": "Tequask",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2004-06-15",
+    "caption": "Fully restored B-24J, USAAF s/n 44-44052, by the Collings Foundation.",
+    "description_original": "Fully restored B-24J, USAAF s/n 44-44052, by the Collings Foundation. Tail and nose carry serial number 44-40973 of the original USAAF B-24J (scrapped) with \"The Dragon And His Tail\" art work. Carries US registration NX224J. At Roberts Field (RDM), Redmond, Oregon, one of many cities visited during the 2004 Wings of Freedom Tour. When on tour the aircraft is on display and provides rides over the "
+  }
+}
