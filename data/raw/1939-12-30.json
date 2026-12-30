@@ -1,0 +1,70 @@
+{
+  "date": "1939-12-30",
+  "edition_number": 121,
+  "source": {
+    "title": "Wikipedia: December 1939",
+    "url": "https://en.wikipedia.org/wiki/December_1939",
+    "permalink": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1392578506",
+    "revid": 1392578506,
+    "license": "CC BY-SA 4.0",
+    "fetched": "2026-12-30T06:29:23+00:00"
+  },
+  "events": [
+    {
+      "kind": "event",
+      "text": "A passenger train and a troop train collided in Naples, killing about 40.",
+      "links": [
+        {
+          "title": "Naples",
+          "url": "https://en.wikipedia.org/wiki/Naples"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "An article written by Hermann Göring appeared in the Völkischer Beobachter warning that as soon as Hitler ordered the Luftwaffe to attack Britain \"it will make an assault such as world history never has experienced.\"",
+      "links": [
+        {
+          "title": "Hermann Göring",
+          "url": "https://en.wikipedia.org/wiki/Hermann_G%C3%B6ring"
+        },
+        {
+          "title": "Völkischer Beobachter",
+          "url": "https://en.wikipedia.org/wiki/V%C3%B6lkischer_Beobachter"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "President Roosevelt named Charles Edison United States Secretary of the Navy.",
+      "links": [
+        {
+          "title": "Franklin D. Roosevelt",
+          "url": "https://en.wikipedia.org/wiki/Franklin_D._Roosevelt"
+        },
+        {
+          "title": "Charles Edison",
+          "url": "https://en.wikipedia.org/wiki/Charles_Edison"
+        },
+        {
+          "title": "United States Secretary of the Navy",
+          "url": "https://en.wikipedia.org/wiki/United_States_Secretary_of_the_Navy"
+        }
+      ]
+    },
+    {
+      "kind": "born",
+      "text": "Born: Felix Pappalardi, rock bassist and producer, in The Bronx, New York (d. 1983)",
+      "links": [
+        {
+          "title": "Felix Pappalardi",
+          "url": "https://en.wikipedia.org/wiki/Felix_Pappalardi"
+        },
+        {
+          "title": "The Bronx",
+          "url": "https://en.wikipedia.org/wiki/The_Bronx"
+        }
+      ]
+    }
+  ]
+}

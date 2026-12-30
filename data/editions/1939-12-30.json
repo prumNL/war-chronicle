@@ -1,0 +1,63 @@
+{
+  "date": "1939-12-30",
+  "number": 121,
+  "articles": [
+    {
+      "section": "Duitsland en de Asmogendheden",
+      "headline": "An article written by Hermann Göring appeared in the Völkischer Beobachter warning that…",
+      "location": "",
+      "body": [
+        "An article written by Hermann Göring appeared in the Völkischer Beobachter warning that as soon as Hitler ordered the Luftwaffe to attack Britain \"it will make an assault such as world history never has experienced.\""
+      ],
+      "context": "Hermann Wilhelm Göring was a German politician, aviator, military commander, and convicted war criminal. He was one of the most powerful figures in the Nazi Party, which controlled Germany from 1933 to 1945.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "An article written by Hermann Göring appeared in the Völkischer Beobachter warning that as soon as Hitler ordered the Luftwaffe to attack Britain \"it will make an assault such as world history never has experienced.\"",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1392578506"
+        },
+        {
+          "title": "Wikipedia: Hermann Göring (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Hermann_G%C3%B6ring"
+        }
+      ]
+    },
+    {
+      "section": "Politiek en diplomatie",
+      "headline": "President Roosevelt named Charles Edison United States Secretary of the Navy",
+      "location": "",
+      "body": [
+        "President Roosevelt named Charles Edison United States Secretary of the Navy."
+      ],
+      "context": "Franklin Delano Roosevelt, also known as FDR, was the 32nd president of the United States, serving from 1933 until his death in 1945. He is the longest-serving US president and the only one to have served more than two terms.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "President Roosevelt named Charles Edison United States Secretary of the Navy.",
+      "sources": [
+        {
+          "title": "Wikipedia: December 1939 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1392578506"
+        },
+        {
+          "title": "Wikipedia: Franklin D. Roosevelt (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Franklin_D._Roosevelt"
+        }
+      ]
+    }
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Hermann_G%C3%B6ring_-_R%C3%B6hr.jpg/960px-Hermann_G%C3%B6ring_-_R%C3%B6hr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Hermann_G%C3%B6ring_-_R%C3%B6hr.jpg",
+    "about": "Hermann Göring",
+    "credit": "Robert Röhr",
+    "license": "Public domain",
+    "license_url": "",
+    "date": "Taken on 6 January 1943[1][2]",
+    "caption": "Hermann Göring, German Reich Marshal.",
+    "description_original": "Hermann Göring, German Reich Marshal. A retouched portrait photograph taken six days prior to his 50th birthday."
+  }
+}
