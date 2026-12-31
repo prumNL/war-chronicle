@@ -1,0 +1,69 @@
+{
+  "date": "1939-12-31",
+  "edition_number": 122,
+  "source": {
+    "title": "Wikipedia: December 1939",
+    "url": "https://en.wikipedia.org/wiki/December_1939",
+    "permalink": "https://en.wikipedia.org/w/index.php?title=December_1939&oldid=1392578506",
+    "revid": 1392578506,
+    "license": "CC BY-SA 4.0",
+    "fetched": "2026-12-31T06:24:06+00:00"
+  },
+  "events": [
+    {
+      "kind": "event",
+      "text": "New Year's Eve observances in Britain, France and Germany were very subdued due to blackout and noise restrictions. Most celebrations were held in private homes with the windows shuttered.",
+      "links": [
+        {
+          "title": "Blackout (wartime)",
+          "url": "https://en.wikipedia.org/wiki/Blackout_(wartime)"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "German Propaganda Minister Joseph Goebbels made a radio address reviewing the official Nazi version of the events of 1939. No predictions were made for 1940 other than saying that the next year \"will be a hard year, and we must be ready for it.\"",
+      "links": [
+        {
+          "title": "Joseph Goebbels",
+          "url": "https://en.wikipedia.org/wiki/Joseph_Goebbels"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "Generalissimo Francisco Franco made a radio broadcast asking \"all Spaniards in this period of depression which follows any war to close the mouths of grumblers and not permit the enemies of the state to take advantage of the situation.\"",
+      "links": [
+        {
+          "title": "Francisco Franco",
+          "url": "https://en.wikipedia.org/wiki/Francisco_Franco"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "Japan and the Soviet Union signed an accord on fishing rights in adjacent territorial waters.",
+      "links": []
+    },
+    {
+      "kind": "born",
+      "text": "Born: Peter Camejo, author, activist and politician, in New York City (d. 2008)",
+      "links": [
+        {
+          "title": "Peter Camejo",
+          "url": "https://en.wikipedia.org/wiki/Peter_Camejo"
+        }
+      ]
+    },
+    {
+      "kind": "died",
+      "text": "Died: Frank Benson, 81, British actor-manager",
+      "links": [
+        {
+          "title": "Frank Benson (actor)",
+          "url": "https://en.wikipedia.org/wiki/Frank_Benson_(actor)"
+        }
+      ]
+    }
+  ]
+}
