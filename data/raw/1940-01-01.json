@@ -1,0 +1,131 @@
+{
+  "date": "1940-01-01",
+  "edition_number": 123,
+  "source": {
+    "title": "Wikipedia: January 1940",
+    "url": "https://en.wikipedia.org/wiki/January_1940",
+    "permalink": "https://en.wikipedia.org/w/index.php?title=January_1940&oldid=1381361214",
+    "revid": 1381361214,
+    "license": "CC BY-SA 4.0",
+    "fetched": "2027-01-01T06:56:41+00:00"
+  },
+  "events": [
+    {
+      "kind": "event",
+      "text": "In the Winter War, the Battle of Raate Road began.",
+      "links": [
+        {
+          "title": "Winter War",
+          "url": "https://en.wikipedia.org/wiki/Winter_War"
+        },
+        {
+          "title": "Battle of Raate Road",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Raate_Road"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "Great Britain increased the age of conscription to 27.",
+      "links": []
+    },
+    {
+      "kind": "event",
+      "text": "In U.S. college football, the Texas A&M Aggies, ranked number #1 in the final Associated Press poll of sportswriters edged the #5 ranked Tulane Green Wave 14–13 in the 1940 Sugar Bowl. The #3 ranked USC Trojans beat the #2 Tennessee Volunteers, 14–0, in the 26th Rose Bowl. The #16 Georgia Tech Yellow Jackets upset the #6 Missouri Tigers 21–7 in the 1940 Orange Bowl. The #12 Clemson Tigers beat the #11 Boston College Eagles 6–3 in the 1940 Cotton Bowl Classic.",
+      "links": [
+        {
+          "title": "Texas A&M Aggies football",
+          "url": "https://en.wikipedia.org/wiki/Texas_A%26M_Aggies_football"
+        },
+        {
+          "title": "1939 college football rankings",
+          "url": "https://en.wikipedia.org/wiki/1939_college_football_rankings"
+        },
+        {
+          "title": "Tulane Green Wave football",
+          "url": "https://en.wikipedia.org/wiki/Tulane_Green_Wave_football"
+        },
+        {
+          "title": "1940 Sugar Bowl",
+          "url": "https://en.wikipedia.org/wiki/1940_Sugar_Bowl"
+        },
+        {
+          "title": "USC Trojans football",
+          "url": "https://en.wikipedia.org/wiki/USC_Trojans_football"
+        },
+        {
+          "title": "Tennessee Volunteers football",
+          "url": "https://en.wikipedia.org/wiki/Tennessee_Volunteers_football"
+        },
+        {
+          "title": "1940 Rose Bowl",
+          "url": "https://en.wikipedia.org/wiki/1940_Rose_Bowl"
+        },
+        {
+          "title": "Georgia Tech Yellow Jackets football",
+          "url": "https://en.wikipedia.org/wiki/Georgia_Tech_Yellow_Jackets_football"
+        },
+        {
+          "title": "Missouri Tigers football",
+          "url": "https://en.wikipedia.org/wiki/Missouri_Tigers_football"
+        },
+        {
+          "title": "1940 Orange Bowl",
+          "url": "https://en.wikipedia.org/wiki/1940_Orange_Bowl"
+        },
+        {
+          "title": "Clemson Tigers football",
+          "url": "https://en.wikipedia.org/wiki/Clemson_Tigers_football"
+        },
+        {
+          "title": "Boston College Eagles football",
+          "url": "https://en.wikipedia.org/wiki/Boston_College_Eagles_football"
+        },
+        {
+          "title": "1940 Cotton Bowl Classic",
+          "url": "https://en.wikipedia.org/wiki/1940_Cotton_Bowl_Classic"
+        }
+      ]
+    },
+    {
+      "kind": "born",
+      "text": "Born: Emilio Del Giudice, theoretical physicist, in Naples, Italy (d. 2014); Pangalian Balindong, Filipino politician, Speaker of the Bangsamoro Parliament, in Lanao (d. 2025)",
+      "links": [
+        {
+          "title": "Emilio Del Giudice",
+          "url": "https://en.wikipedia.org/wiki/Emilio_Del_Giudice"
+        },
+        {
+          "title": "Naples",
+          "url": "https://en.wikipedia.org/wiki/Naples"
+        },
+        {
+          "title": "Italy",
+          "url": "https://en.wikipedia.org/wiki/Italy"
+        },
+        {
+          "title": "Pangalian Balindong",
+          "url": "https://en.wikipedia.org/wiki/Pangalian_Balindong"
+        },
+        {
+          "title": "Speaker of the Bangsamoro Parliament",
+          "url": "https://en.wikipedia.org/wiki/Speaker_of_the_Bangsamoro_Parliament"
+        },
+        {
+          "title": "Lanao (province)",
+          "url": "https://en.wikipedia.org/wiki/Lanao_(province)"
+        }
+      ]
+    },
+    {
+      "kind": "died",
+      "text": "Died: Ferdo Šišić, 70, Croatian historian",
+      "links": [
+        {
+          "title": "Ferdo Šišić",
+          "url": "https://en.wikipedia.org/wiki/Ferdo_%C5%A0i%C5%A1i%C4%87"
+        }
+      ]
+    }
+  ]
+}

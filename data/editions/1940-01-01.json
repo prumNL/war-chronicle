@@ -1,0 +1,59 @@
+{
+  "date": "1940-01-01",
+  "number": 123,
+  "articles": [
+    {
+      "section": "Westfront en Oostfront",
+      "headline": "In the Winter War, the Battle of Raate Road began",
+      "location": "",
+      "body": [
+        "In the Winter War, the Battle of Raate Road began."
+      ],
+      "context": "The Winter War was a war between the Soviet Union and Finland. It began with a Soviet invasion of Finland on 30 November 1939, three months after the outbreak of World War II, and ended three and a half months later with the Moscow Peace Treaty on 13 March 1940.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "In the Winter War, the Battle of Raate Road began.",
+      "sources": [
+        {
+          "title": "Wikipedia: January 1940 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=January_1940&oldid=1381361214"
+        },
+        {
+          "title": "Wikipedia: Winter War (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Winter_War"
+        }
+      ]
+    },
+    {
+      "section": "Overleden",
+      "headline": "Overleden op deze dag",
+      "location": "",
+      "body": [
+        "Ferdo Šišić (70), Croatian historian"
+      ],
+      "context": "",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "Died: Ferdo Šišić, 70, Croatian historian",
+      "sources": [
+        {
+          "title": "Wikipedia: January 1940 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=January_1940&oldid=1381361214"
+        }
+      ]
+    }
+  ],
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/A_Finnish_Maxim_M-32_machine_gun_nest_during_the_Winter_War.jpg/960px-A_Finnish_Maxim_M-32_machine_gun_nest_during_the_Winter_War.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:A_Finnish_Maxim_M-32_machine_gun_nest_during_the_Winter_War.jpg",
+    "about": "Winter War",
+    "credit": "Unknown author.",
+    "license": "Public domain",
+    "license_url": "",
+    "date": "Taken on 21 February 1940",
+    "caption": "Konekivääripesäke 100 m ryssistä n. 5 km Lemetistä pohjoiseen.",
+    "description_original": "Konekivääripesäke 100 m ryssistä n. 5 km Lemetistä pohjoiseen. Kuvan ampuja puolankalainen Antti Väisänen. Vasemmalla puolella todennäköisesti Onni Valkonen."
+  }
+}

@@ -1078,6 +1078,15 @@
     "Overleden",
     "Pacific"
    ]
+  },
+  {
+   "date": "1940-01-01",
+   "number": 123,
+   "headline": "In the Winter War, the Battle of Raate Road began",
+   "topics": [
+    "Overleden",
+    "Westfront en Oostfront"
+   ]
   }
  ]
 }
