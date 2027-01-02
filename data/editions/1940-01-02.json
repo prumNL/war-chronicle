@@ -1,0 +1,86 @@
+{
+  "date": "1940-01-02",
+  "number": 124,
+  "articles": [
+    {
+      "section": "Westfront en Oostfront",
+      "headline": "Soviet submarine S-2 hit a Swedish naval mine in the Sea of Åland and sank with the loss…",
+      "location": "",
+      "body": [
+        "Soviet submarine S-2 hit a Swedish naval mine in the Sea of Åland and sank with the loss of all 50 crew."
+      ],
+      "context": "S-2 was the second S-class submarine of the Soviet Navy. In early 1940, it entered Swedish territorial waters in the Sea of Åland where it hit a Swedish naval mine, and sank on January 2, 1940, with the loss of all 50 crew members.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "Soviet submarine S-2 hit a Swedish naval mine in the Sea of Åland and sank with the loss of all 50 crew.",
+      "sources": [
+        {
+          "title": "Wikipedia: January 1940 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=January_1940&oldid=1381361214"
+        },
+        {
+          "title": "Wikipedia: Soviet submarine S-2 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Soviet_submarine_S-2"
+        }
+      ]
+    },
+    {
+      "section": "Internationale ontwikkelingen",
+      "headline": "The Irish government introduced emergency powers to incarcerate members of the Irish…",
+      "location": "",
+      "body": [
+        "The Irish government introduced emergency powers to incarcerate members of the Irish Republican Army without trial."
+      ],
+      "context": "The Irish Republican Army was an Irish republican paramilitary organisation that carried on a number of violent campaigns between 1922 and 1969, in pursuit of a 32-county Irish republic. It arose from a split in the original IRA over the signing of the Anglo-Irish Treaty in December 1921, and was known during the ensuing Civil War as the Anti-Treaty IRA or the \"Irregulars\".",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "The Irish government introduced emergency powers to incarcerate members of the Irish Republican Army without trial.",
+      "sources": [
+        {
+          "title": "Wikipedia: January 1940 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=January_1940&oldid=1381361214"
+        },
+        {
+          "title": "Wikipedia: Irish Republican Army (1922–1969) (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Irish_Republican_Army_(1922%E2%80%9369)"
+        }
+      ]
+    },
+    {
+      "section": "Politiek en diplomatie",
+      "headline": "Adolf Hitler's traditional New Year's reception of the diplomatic corps in the Reich…",
+      "location": "",
+      "body": [
+        "Adolf Hitler's traditional New Year's reception of the diplomatic corps in the Reich Chancellory was canceled due to the war."
+      ],
+      "context": "Adolf Hitler was an Austrian-born German politician who was dictator of Germany in the Nazi era from 1933 until his suicide in 1945. He rose to power as the leader of the Nazi Party, becoming the chancellor of Germany in 1933 and then taking the title of Führer und Reichskanzler in 1934.",
+      "status": "auto",
+      "auto": true,
+      "translated": true,
+      "original": "Adolf Hitler's traditional New Year's reception of the diplomatic corps in the Reich Chancellory was canceled due to the war.",
+      "sources": [
+        {
+          "title": "Wikipedia: January 1940 (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/w/index.php?title=January_1940&oldid=1381361214"
+        },
+        {
+          "title": "Wikipedia: Adolf Hitler (CC BY-SA 4.0)",
+          "url": "https://en.wikipedia.org/wiki/Adolf_Hitler"
+        }
+      ]
+    }
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Stamp_of_Moldova_md102cvs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Stamp_of_Moldova_md102cvs.jpg",
+    "about": "Soviet submarine S-2",
+    "credit": "Post of Moldova",
+    "license": "Public domain",
+    "license_url": "",
+    "date": "2003",
+    "caption": "Stamp of Moldova showing Alexander Marinesko and soviet submarine of serie IX (included S-1, S-2 and S-3 only) at the background.",
+    "description_original": "Stamp of Moldova showing Alexander Marinesko and soviet submarine of serie IX (included S-1, S-2 and S-3 only) at the background. Marinesko is well-known as a commander of S-13 submarine of serie IX-bis which sank german transport ships Wilhelm Gustloff and General Steuben."
+  }
+}

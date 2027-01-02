@@ -1,0 +1,66 @@
+{
+  "date": "1940-01-02",
+  "edition_number": 124,
+  "source": {
+    "title": "Wikipedia: January 1940",
+    "url": "https://en.wikipedia.org/wiki/January_1940",
+    "permalink": "https://en.wikipedia.org/w/index.php?title=January_1940&oldid=1381361214",
+    "revid": 1381361214,
+    "license": "CC BY-SA 4.0",
+    "fetched": "2027-01-02T06:17:28+00:00"
+  },
+  "events": [
+    {
+      "kind": "event",
+      "text": "The Irish government introduced emergency powers to incarcerate members of the Irish Republican Army without trial.",
+      "links": [
+        {
+          "title": "Irish Republican Army (1922–69)",
+          "url": "https://en.wikipedia.org/wiki/Irish_Republican_Army_(1922%E2%80%9369)"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "Soviet submarine S-2 hit a Swedish naval mine in the Sea of Åland and sank with the loss of all 50 crew.",
+      "links": [
+        {
+          "title": "Soviet submarine S-2",
+          "url": "https://en.wikipedia.org/wiki/Soviet_submarine_S-2"
+        },
+        {
+          "title": "Sea of Åland",
+          "url": "https://en.wikipedia.org/wiki/Sea_of_%C3%85land"
+        }
+      ]
+    },
+    {
+      "kind": "event",
+      "text": "Adolf Hitler's traditional New Year's reception of the diplomatic corps in the Reich Chancellory was canceled due to the war.",
+      "links": [
+        {
+          "title": "Adolf Hitler",
+          "url": "https://en.wikipedia.org/wiki/Adolf_Hitler"
+        },
+        {
+          "title": "Diplomatic corps",
+          "url": "https://en.wikipedia.org/wiki/Diplomatic_corps"
+        }
+      ]
+    },
+    {
+      "kind": "born",
+      "text": "Born: Jim Bakker, televangelist, in Muskegon, Michigan",
+      "links": [
+        {
+          "title": "Jim Bakker",
+          "url": "https://en.wikipedia.org/wiki/Jim_Bakker"
+        },
+        {
+          "title": "Muskegon, Michigan",
+          "url": "https://en.wikipedia.org/wiki/Muskegon,_Michigan"
+        }
+      ]
+    }
+  ]
+}
